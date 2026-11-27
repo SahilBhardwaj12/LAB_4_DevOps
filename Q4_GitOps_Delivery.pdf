@@ -1,0 +1,950 @@
+%PDF-1.4
+%¿÷¢þ
+%QDF-1.0
+
+%% Original object ID: 9 0
+1 0 obj
+<<
+  /PageMode /UseNone
+  /Pages 3 0 R
+  /Type /Catalog
+>>
+endobj
+
+%% Original object ID: 10 0
+2 0 obj
+<<
+  /Author (Sahil Bhardwaj)
+  /CreationDate (D:20261127055158+00'00')
+  /Creator (\(unspecified\))
+  /Keywords ()
+  /ModDate (D:20261127055158+00'00')
+  /Producer (ReportLab PDF Library - \(opensource\))
+  /Subject (\(unspecified\))
+  /Title (Lab 4 Q4 - GitOps-based Delivery with Argo CD)
+  /Trapped /False
+>>
+endobj
+
+%% Original object ID: 11 0
+3 0 obj
+<<
+  /Count 3
+  /Kids [
+    4 0 R
+    5 0 R
+    6 0 R
+  ]
+  /Type /Pages
+>>
+endobj
+
+%% Page 1
+%% Original object ID: 6 0
+4 0 obj
+<<
+  /Contents 7 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 2
+%% Original object ID: 7 0
+5 0 obj
+<<
+  /Contents 10 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 3
+%% Original object ID: 8 0
+6 0 obj
+<<
+  /Contents 12 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Contents for page 1
+%% Original object ID: 12 0
+7 0 obj
+<<
+  /Length 8 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q4: GitOps-based Delivery with Argo CD) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 1) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 775.7008 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf .145098 .388235 .921569 rg (Lab 4  ) Tj (|) Tj (  Question 4  ) Tj (|) Tj (  5 marks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 748.7008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (GitOps-based Delivery with Argo CD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.7008 cm
+q
+.294118 .333333 .388235 rg
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 13 TL (Git as the single source of truth for declarative deployments, with automated reconciliation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 670.7008 cm
+q
+.952941 .956863 .964706 rg
+n 0 51 481.8898 -51 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Course) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 37 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Advanced Deployment Strategies & Enterprise DevOps \(Lab 4\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Repository) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (https://github.com/SahilBhardwaj/LAB_4_DevOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Submitted by) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Sahil Bhardwaj \(GitHub\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.5 w
+n 0 51 m 481.8898 51 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 51 l S
+n 481.8898 0 m 481.8898 51 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 664.7008 cm
+Q
+q
+1 0 0 1 62.69291 635.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (1. Objective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 603.9008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.6 Tf 13.4 TL (Implement GitOps delivery: the desired state of the application lives declaratively in Git, and an in-cluster) Tj T* (controller \(Argo CD\) continuously compares it with the live cluster and reconciles any difference automatically.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 574.9008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (2. GitOps principles applied) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 462.9008 cm
+q
+.058824 .164706 .290196 rg
+n 0 107 481.8898 -17 re f*
+1 1 1 rg
+n 0 90 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 73 481.8898 -28 re f*
+1 1 1 rg
+n 0 45 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 28 481.8898 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 93 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Principle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 119.3858 93 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (How it is implemented) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Declarative) Tj T* ET
+Q
+Q
+q
+1 0 0 1 119.3858 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Kubernetes manifests \(Deployment, Service, Kustomization\) describe the whole desired state) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 59 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Versioned and immutable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 119.3858 48 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Manifests live in ) Tj /F2 8.6 Tf (gitops/apps/demo-app) Tj /F1 8.6 Tf ( in this repository; every change is a commit \(audit) Tj T* (trail, easy revert\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Pulled automatically) Tj T* ET
+Q
+Q
+q
+1 0 0 1 119.3858 31 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Argo CD in the cluster ) Tj /F3 8.6 Tf (pulls) Tj /F1 8.6 Tf ( from Git; CI never needs cluster credentials) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Continuously reconciled) Tj T* ET
+Q
+Q
+q
+1 0 0 1 119.3858 3 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (syncPolicy.automated) Tj /F1 8.6 Tf ( with ) Tj /F2 8.6 Tf (selfHeal) Tj /F1 8.6 Tf ( \(undo manual drift\) and ) Tj /F2 8.6 Tf (prune) Tj /F1 8.6 Tf ( \(remove objects deleted) Tj T* (from Git\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 107 m 481.8898 107 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 107 l S
+n 481.8898 0 m 481.8898 107 l S
+n 0 90 m 481.8898 90 l S
+n 0 73 m 481.8898 73 l S
+n 0 45 m 481.8898 45 l S
+n 0 28 m 481.8898 28 l S
+n 113.3858 0 m 113.3858 107 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 455.9008 cm
+Q
+q
+1 0 0 1 62.69291 435.9008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Delivery flow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 382.5008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 43.5 Tm /F4 6.9 Tf 8.4 TL (Developer -> git push \(change image tag / replicas\)) Tj T* (   -> GitHub repository \(single source of truth\)) Tj T* (   -> Argo CD detects new commit \(poll/webhook\)) Tj T* (   -> diff: desired \(Git\) vs live \(cluster\)) Tj T* (   -> automated sync applies the difference) Tj T* (   -> cluster == Git   \(manual kubectl changes are reverted by selfHeal\)) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 353.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (3. Implementation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 338.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (gitops/apps/demo-app/deployment.yaml) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 198.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 127.5 Tm /F4 6.9 Tf 8.4 TL (apiVersion: apps/v1) Tj T* (kind: Deployment) Tj T* (metadata: { name: demo-app, labels: { app: demo-app } }) Tj T* (spec:) Tj T* (  replicas: 2) Tj T* (  selector: { matchLabels: { app: demo-app } }) Tj T* (  template:) Tj T* (    metadata: { labels: { app: demo-app } }) Tj T* (    spec:) Tj T* (      containers:) Tj T* (        - name: demo-app) Tj T* (          image: devops-lab4-app:1.0.0      # GitOps: change this tag via a Git commit) Tj T* (          imagePullPolicy: IfNotPresent) Tj T* (          ports: [{ containerPort: 5000 }]) Tj T* (          env: [{ name: APP_VERSION, value: "1.0.0" }]) Tj T* (          readinessProbe: { httpGet: { path: /health, port: 5000 } }) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 180.1008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (gitops/apps/demo-app/service.yaml) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 123.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 43.5 Tm /F4 6.9 Tf 8.4 TL (apiVersion: v1) Tj T* (kind: Service) Tj T* (metadata: { name: demo-app }) Tj T* (spec:) Tj T* (  selector: { app: demo-app }) Tj T* (  ports: [{ port: 80, targetPort: 5000 }]) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 105.7008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (gitops/apps/demo-app/kustomization.yaml) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 74.50079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 18.3 Tm /F4 6.9 Tf 8.4 TL (apiVersion: kustomize.config.k8s.io/v1beta1) Tj T* (kind: Kustomization) Tj T* (resources: [deployment.yaml, service.yaml]) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 56.50079 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (gitops/argocd/application.yaml) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+
+8 0 obj
+7133
+endobj
+
+%% Original object ID: 1 0
+9 0 obj
+<<
+  /F1 14 0 R
+  /F2 15 0 R
+  /F3 16 0 R
+  /F4 17 0 R
+>>
+endobj
+
+%% Contents for page 2
+%% Original object ID: 13 0
+10 0 obj
+<<
+  /Length 11 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q4: GitOps-based Delivery with Argo CD) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 2) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 678.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 102.3 Tm /F4 6.9 Tf 8.4 TL (apiVersion: argoproj.io/v1alpha1) Tj T* (kind: Application) Tj T* (metadata: { name: demo-app, namespace: argocd }) Tj T* (spec:) Tj T* (  project: default) Tj T* (  source:) Tj T* (    repoURL: https://github.com/SahilBhardwaj/LAB_4_DevOps.git) Tj T* (    targetRevision: main) Tj T* (    path: gitops/apps/demo-app) Tj T* (  destination: { server: https://kubernetes.default.svc, namespace: demo }) Tj T* (  syncPolicy:) Tj T* (    automated: { prune: true, selfHeal: true }   # automated reconciliation) Tj T* (    syncOptions: [CreateNamespace=true]) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 660.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (gitops/setup.sh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 536.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 110.7 Tm /F4 6.9 Tf 8.4 TL (#!/usr/bin/env bash) Tj T* (# Needs: docker, kind, kubectl. Creates a local cluster with Argo CD.) Tj T* (set -euo pipefail) Tj T* (cd "$\(dirname "$0"\)/..") Tj T* (kind create cluster --name lab4 || true) Tj T* (docker build -t devops-lab4-app:1.0.0 app) Tj T* (kind load docker-image devops-lab4-app:1.0.0 --name lab4) Tj T* (kubectl create namespace argocd --dry-run=client -o yaml | kubectl apply -f -) Tj T* (kubectl apply -n argocd --server-side -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml) Tj T* (kubectl -n argocd rollout status deploy/argocd-server --timeout=300s) Tj T* (kubectl apply -f gitops/argocd/application.yaml) Tj T* (echo "Argo CD admin password:") Tj T* (kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath='{.data.password}' | base64 -d; echo) Tj T* (echo "UI: kubectl -n argocd port-forward svc/argocd-server 8443:443  -> https://localhost:8443") Tj T* ET
+Q
+q
+1 0 0 1 62.69291 518.9008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (gitops/demo-reconcile.sh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 445.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 60.3 Tm /F4 6.9 Tf 8.4 TL (#!/usr/bin/env bash) Tj T* (# Demonstrates drift detection + self-heal \(Git = single source of truth\).) Tj T* (echo "Replicas in Git: 2.  Manually scaling to 5 \(drift\)...") Tj T* (kubectl -n demo scale deploy/demo-app --replicas=5) Tj T* (sleep 2; kubectl -n demo get deploy demo-app) Tj T* (echo "Waiting for Argo CD self-heal..."; sleep 30) Tj T* (kubectl -n demo get deploy demo-app    # back to 2) Tj T* (echo "Now change replicas in Git, push, and watch Argo CD sync it automatically.") Tj T* ET
+Q
+q
+1 0 0 1 62.69291 416.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (4. Validation performed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 368.7008 cm
+q
+1 .968627 .929412 rg
+n 0 43 481.8898 -43 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 5 cm
+q
+BT 1 0 0 1 0 24.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Honest scope note:) Tj /F1 8.6 Tf ( a Kubernetes cluster and Argo CD cannot run in the authoring sandbox. What was verified there is) Tj T* (that every manifest is syntactically valid and of the expected kind \(below\). The live reconciliation run is done with ) Tj /F2 8.6 Tf (make) Tj T* (gitops) Tj /F1 8.6 Tf ( on a machine with Docker, kind and kubectl; capture the screenshots listed in section 6.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.984314 .572549 .235294 RG
+.8 w
+n 0 43 m 481.8898 43 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 43 l S
+n 481.8898 0 m 481.8898 43 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 361.7008 cm
+Q
+q
+1 0 0 1 62.69291 351.7008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (YAML parse check of all manifests \(Kind shown for Kubernetes objects\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.1008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 68.7 Tm /F4 6.9 Tf 8.4 TL (VALID  .github/workflows/ci.yml                      kinds=['-']) Tj T* (VALID  blue-green/docker-compose.yml                 kinds=['-']) Tj T* (VALID  canary/docker-compose.yml                     kinds=['-']) Tj T* (VALID  dr/docker-compose.yml                         kinds=['-']) Tj T* (VALID  gitops/apps/demo-app/deployment.yaml          kinds=['Deployment']) Tj T* (VALID  gitops/apps/demo-app/kustomization.yaml       kinds=['Kustomization']) Tj T* (VALID  gitops/apps/demo-app/service.yaml             kinds=['Service']) Tj T* (VALID  gitops/argocd/application.yaml                kinds=['Application']) Tj T* (VALID  secrets/docker-compose.yml                    kinds=['-']) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 241.1008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (5. Expected reconciliation behaviour) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 90.10079 cm
+q
+.058824 .164706 .290196 rg
+n 0 146 481.8898 -17 re f*
+1 1 1 rg
+n 0 129 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 101 481.8898 -28 re f*
+1 1 1 rg
+n 0 73 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 45 481.8898 -17 re f*
+1 1 1 rg
+n 0 28 481.8898 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 132 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 132 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Action) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 132 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Expected result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 104 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (make gitops) Tj /F1 8.6 Tf (: kind cluster + Argo CD + Application) Tj T* (applied) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 104 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (App status ) Tj /F2 8.6 Tf (Synced / Healthy) Tj /F1 8.6 Tf (; 2 pods in namespace) Tj T* /F2 8.6 Tf (demo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 87 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 76 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (kubectl -n demo scale deploy/demo-app --replicas=5) Tj /F1 8.6 Tf  T* (\(manual drift\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 76 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Argo CD marks app OutOfSync, then selfHeal returns) Tj T* (replicas to ) Tj /F2 8.6 Tf (2) Tj /F1 8.6 Tf ( within ~30 s) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 59 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 59 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Edit ) Tj /F2 8.6 Tf (replicas: 3) Tj /F1 8.6 Tf ( in deployment.yaml, commit and push) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 48 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Argo CD syncs automatically; cluster shows ) Tj /F2 8.6 Tf (3) Tj /F1 8.6 Tf ( pods) Tj T* (with no manual kubectl) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 31 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (git revert) Tj /F1 8.6 Tf ( the commit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Cluster returns to 2 replicas: rollback is a Git operation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Change image tag/version env in Git, push) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Rolling update performed by Kubernetes, triggered) Tj T* (only by the commit) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 146 m 481.8898 146 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 146 l S
+n 481.8898 0 m 481.8898 146 l S
+n 0 129 m 481.8898 129 l S
+n 0 101 m 481.8898 101 l S
+n 0 73 m 481.8898 73 l S
+n 0 45 m 481.8898 45 l S
+n 0 28 m 481.8898 28 l S
+n 34.01575 0 m 34.01575 146 l S
+n 260.7874 0 m 260.7874 146 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 83.10079 cm
+Q
+ 
+endstream
+endobj
+
+11 0 obj
+8040
+endobj
+
+%% Contents for page 3
+%% Original object ID: 14 0
+12 0 obj
+<<
+  /Length 13 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q4: GitOps-based Delivery with Argo CD) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 3) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 770.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (6. Evidence to add \(screenshots\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 752.7008 cm
+q
+BT 1 0 0 1 3 3.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 3.4 Tm 13 TL /F1 9.6 Tf 0 0 0 rg (Argo CD UI showing ) Tj /F2 9.6 Tf (demo-app) Tj /F1 9.6 Tf ( as Synced and Healthy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 737.7008 cm
+q
+BT 1 0 0 1 3 3.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 3.4 Tm 13 TL /F1 9.6 Tf 0 0 0 rg (Terminal output of ) Tj /F2 9.6 Tf (demo-reconcile.sh) Tj /F1 9.6 Tf ( \(replicas 5, then healed back to 2\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 722.7008 cm
+q
+BT 1 0 0 1 3 3.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 3.4 Tm /F1 9.6 Tf 13 TL (GitHub commit that changed the desired state and the resulting Argo CD sync event.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 717.7008 cm
+Q
+q
+1 0 0 1 56.69291 696.7008 cm
+q
+.976471 .980392 .984314 rg
+n 0 21 481.8898 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 5 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Screenshot placeholder:) Tj /F1 8.6 Tf ( Argo CD application tree \(Synced/Healthy\) - paste here before submitting.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.611765 .639216 .686275 RG
+.8 w
+n 0 21 m 481.8898 21 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 21 l S
+n 481.8898 0 m 481.8898 21 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 689.7008 cm
+Q
+q
+1 0 0 1 56.69291 668.7008 cm
+q
+.976471 .980392 .984314 rg
+n 0 21 481.8898 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 5 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Screenshot placeholder:) Tj /F1 8.6 Tf ( output of demo-reconcile.sh showing drift healed - paste here before submitting.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.611765 .639216 .686275 RG
+.8 w
+n 0 21 m 481.8898 21 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 21 l S
+n 481.8898 0 m 481.8898 21 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 661.7008 cm
+Q
+q
+1 0 0 1 62.69291 632.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (7. Analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 505.7008 cm
+q
+.058824 .164706 .290196 rg
+n 0 122 481.8898 -17 re f*
+1 1 1 rg
+n 0 105 481.8898 -105 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 108 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Advantages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 108 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 14 cm
+q
+BT 1 0 0 1 0 79.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Full audit trail and easy rollback through Git history.) Tj  T*  T* (Self-healing: configuration drift is automatically corrected.) Tj  T*  T* (Security: cluster credentials stay inside the cluster \(pull) Tj T* (model\).) Tj  T*  T* (Reproducible environments from a single repo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 3 cm
+q
+BT 1 0 0 1 0 90.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Git and Argo CD become critical dependencies.) Tj  T*  T* (Secrets must not be stored in plain text in Git: needs Sealed) Tj T* (Secrets / External Secrets / Vault \(see Q6\).) Tj  T*  T* (Eventual \(not instant\) consistency: sync happens after) Tj T* (polling or webhook.) Tj  T*  T* (Learning curve for repo layout and promotion workflows.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 122 m 481.8898 122 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 122 l S
+n 481.8898 0 m 481.8898 122 l S
+n 0 105 m 481.8898 105 l S
+n 240.9449 0 m 240.9449 122 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 498.7008 cm
+Q
+ 
+endstream
+endobj
+
+13 0 obj
+3715
+endobj
+
+%% Original object ID: 2 0
+14 0 obj
+<<
+  /BaseFont /Helvetica
+  /Encoding /WinAnsiEncoding
+  /Name /F1
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 3 0
+15 0 obj
+<<
+  /BaseFont /Helvetica-Bold
+  /Encoding /WinAnsiEncoding
+  /Name /F2
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 4 0
+16 0 obj
+<<
+  /BaseFont /Helvetica-Oblique
+  /Encoding /WinAnsiEncoding
+  /Name /F3
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 5 0
+17 0 obj
+<<
+  /BaseFont /Courier
+  /Encoding /WinAnsiEncoding
+  /Name /F4
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+xref
+0 18
+0000000000 65535 f 
+0000000052 00000 n 
+0000000155 00000 n 
+0000000512 00000 n 
+0000000641 00000 n 
+0000000956 00000 n 
+0000001272 00000 n 
+0000001602 00000 n 
+0000008790 00000 n 
+0000008838 00000 n 
+0000008963 00000 n 
+0000017060 00000 n 
+0000017133 00000 n 
+0000020905 00000 n 
+0000020954 00000 n 
+0000021100 00000 n 
+0000021251 00000 n 
+0000021405 00000 n 
+trailer <<
+  /Info 2 0 R
+  /Root 1 0 R
+  /Size 18
+  /ID [<941c05b232bbdf483bfd14d182d17e85><acf38dfc202cdd86bc457398b5c4c1a1>]
+>>
+startxref
+21522
+%%EOF

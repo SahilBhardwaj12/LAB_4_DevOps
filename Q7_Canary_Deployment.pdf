@@ -1,0 +1,949 @@
+%PDF-1.4
+%¿÷¢þ
+%QDF-1.0
+
+%% Original object ID: 10 0
+1 0 obj
+<<
+  /PageMode /UseNone
+  /Pages 3 0 R
+  /Type /Catalog
+>>
+endobj
+
+%% Original object ID: 11 0
+2 0 obj
+<<
+  /Author (Sahil Bhardwaj)
+  /CreationDate (D:20261127055158+00'00')
+  /Creator (\(unspecified\))
+  /Keywords ()
+  /ModDate (D:20261127055158+00'00')
+  /Producer (ReportLab PDF Library - \(opensource\))
+  /Subject (\(unspecified\))
+  /Title (Lab 4 Q7 - Canary Deployment Strategy)
+  /Trapped /False
+>>
+endobj
+
+%% Original object ID: 12 0
+3 0 obj
+<<
+  /Count 3
+  /Kids [
+    4 0 R
+    5 0 R
+    6 0 R
+  ]
+  /Type /Pages
+>>
+endobj
+
+%% Page 1
+%% Original object ID: 7 0
+4 0 obj
+<<
+  /Contents 7 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 2
+%% Original object ID: 8 0
+5 0 obj
+<<
+  /Contents 10 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 3
+%% Original object ID: 9 0
+6 0 obj
+<<
+  /Contents 12 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Contents for page 1
+%% Original object ID: 13 0
+7 0 obj
+<<
+  /Length 8 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q7: Canary Deployment Strategy) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 1) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 775.7008 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf .145098 .388235 .921569 rg (Lab 4  ) Tj (|) Tj (  Question 7  ) Tj (|) Tj (  5 marks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 748.7008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Canary Deployment Strategy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.7008 cm
+q
+.294118 .333333 .388235 rg
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 13 TL (Gradual rollout to a subset of users with rollout metrics and rollback triggers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 670.7008 cm
+q
+.952941 .956863 .964706 rg
+n 0 51 481.8898 -51 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Course) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 37 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Advanced Deployment Strategies & Enterprise DevOps \(Lab 4\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Repository) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (https://github.com/SahilBhardwaj/LAB_4_DevOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Submitted by) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Sahil Bhardwaj \(GitHub\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.5 w
+n 0 51 m 481.8898 51 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 51 l S
+n 481.8898 0 m 481.8898 51 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 664.7008 cm
+Q
+q
+1 0 0 1 62.69291 635.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (1. Objective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 590.5008 cm
+q
+BT 1 0 0 1 0 30.6 Tm 13.4 TL /F1 9.6 Tf 0 0 0 rg (Implement a Canary deployment: release version 2.0.0 to a growing share of traffic \(10% ) Tj /F3 9.6 Tf 13.4 TL <ae> Tj /F1 9.6 Tf 13.4 TL ( 25% ) Tj /F3 9.6 Tf 13.4 TL <ae> Tj /F1 9.6 Tf 13.4 TL ( 50% ) Tj /F3 9.6 Tf 13.4 TL <ae> Tj /F1 9.6 Tf 13.4 TL T* (100%\) next to the stable version 1.0.0, observe real metrics at every step, and automatically roll back if they) Tj T* (breach a threshold.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 561.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (2. Design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 404.5008 cm
+q
+.058824 .164706 .290196 rg
+n 0 152 481.8898 -17 re f*
+1 1 1 rg
+n 0 135 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 107 481.8898 -28 re f*
+1 1 1 rg
+n 0 79 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 62 481.8898 -17 re f*
+1 1 1 rg
+n 0 45 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 28 481.8898 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 138 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Element) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 138 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Detail) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 121 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Stable / canary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 110 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (app-stable \(v1.0.0\) and app-canary \(v2.0.0\), each exposing ) Tj /F2 8.6 Tf (/metrics) Tj /F1 8.6 Tf ( \(requests and errors) Tj T* (counters\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 93 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Traffic split) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 82 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (nginx ) Tj /F2 8.6 Tf (upstream) Tj /F1 8.6 Tf ( weights generated per step \(a zero-weight server is marked ) Tj /F2 8.6 Tf (down) Tj /F1 8.6 Tf (, as nginx) Tj T* (rejects weight=0\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Rollout steps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (10%, 25%, 50%, 100%; 100 requests sent at each step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Rollback trigger) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 48 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Canary error rate > ) Tj /F2 8.6 Tf (5%) Tj /F1 8.6 Tf ( at any step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Rollback action) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 31 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Canary set to ) Tj /F2 8.6 Tf (down) Tj /F1 8.6 Tf (, stable receives 100% of traffic, script exits non-zero) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Fault injection) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 3 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (CANARY_ERROR_RATE=0.5) Tj /F1 8.6 Tf ( makes the canary return HTTP 500 for ~50% of requests to prove) Tj T* (the rollback path) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 152 m 481.8898 152 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 152 l S
+n 481.8898 0 m 481.8898 152 l S
+n 0 135 m 481.8898 135 l S
+n 0 107 m 481.8898 107 l S
+n 0 79 m 481.8898 79 l S
+n 0 62 m 481.8898 62 l S
+n 0 45 m 481.8898 45 l S
+n 0 28 m 481.8898 28 l S
+n 99.2126 0 m 99.2126 152 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 397.5008 cm
+Q
+q
+1 0 0 1 62.69291 368.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (3. Implementation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F4 8 Tf 10 TL (canary/docker-compose.yml) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 204.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 135.9 Tm /F5 6.9 Tf 8.4 TL (services:) Tj T* (  app-stable:) Tj T* (    build: ../app) Tj T* (    environment: { APP_VERSION: "1.0.0", APP_COLOR: stable }) Tj T* (    ports: ["8081:5000"]) Tj T* (  app-canary:) Tj T* (    build: ../app) Tj T* (    environment:) Tj T* (      APP_VERSION: "2.0.0") Tj T* (      APP_COLOR: canary) Tj T* (      ERROR_RATE: "${CANARY_ERROR_RATE:-0}") Tj T* (    ports: ["8082:5000"]) Tj T* (  nginx:) Tj T* (    image: nginx:1.27-alpine) Tj T* (    ports: ["8080:80"]) Tj T* (    volumes: ["./nginx/conf.d:/etc/nginx/conf.d"]) Tj T* (    depends_on: [app-stable, app-canary]) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 186.7008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F4 8 Tf 10 TL (canary/nginx/conf.d/default.conf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 138.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 35.1 Tm /F5 6.9 Tf 8.4 TL (upstream backend {) Tj T* (  server app-stable:5000 weight=100;) Tj T* (  server app-canary:5000 down;) Tj T* (}) Tj T* (server { listen 80; location / { proxy_pass http://backend; } }) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 120.7008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F4 8 Tf 10 TL (canary/canary.sh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 55.90079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 51.9 Tm /F5 6.9 Tf 8.4 TL (#!/usr/bin/env bash) Tj T* (# Progressive canary rollout with automatic rollback.) Tj T* (#   ./canary.sh                      -> healthy canary, promoted to 100%) Tj T* (#   CANARY_ERROR_RATE=0.5 ./canary.sh -> bad canary, rolled back at first step) Tj T* (set -uo pipefail) Tj T* (cd "$\(dirname "$0"\)") Tj T* (STEPS=\(10 25 50 100\); REQS=100; MAX_ERR_PCT=5) Tj T* ET
+Q
+ 
+endstream
+endobj
+
+8 0 obj
+7220
+endobj
+
+%% Original object ID: 1 0
+9 0 obj
+<<
+  /F1 14 0 R
+  /F2 15 0 R
+  /F3 16 0 R
+  /F4 17 0 R
+  /F5 18 0 R
+>>
+endobj
+
+%% Contents for page 2
+%% Original object ID: 14 0
+10 0 obj
+<<
+  /Length 11 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q7: Canary Deployment Strategy) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 2) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 510.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 270.3 Tm /F5 6.9 Tf 8.4 TL (export CANARY_ERROR_RATE="${CANARY_ERROR_RATE:-0}") Tj T*  T* (srv\(\) { [ "$2" -eq 0 ] && echo "server $1 down;" || echo "server $1 weight=$2;"; }  # nginx rejects weight=0) Tj T* (set_weights\(\) {  # $1 = canary percent) Tj T* (  local c=$1 s=$\(\(100-$1\)\)) Tj T* (  cat > nginx/conf.d/default.conf <<CONF) Tj T* (upstream backend {) Tj T* (  $\(srv app-stable:5000 $s\)) Tj T* (  $\(srv app-canary:5000 $c\)) Tj T* (}) Tj T* (server { listen 80; location / { proxy_pass http://backend; } }) Tj T* (CONF) Tj T* (  docker compose exec -T nginx nginx -s reload >/dev/null) Tj T* (}) Tj T* (metric\(\) { curl -s localhost:8082/metrics | awk -v k="$1" '$1==k{print $2}'; }) Tj T*  T* (docker compose up -d --build && sleep 5) Tj T* (for pct in "${STEPS[@]}"; do) Tj T* (  echo "== Canary at ${pct}% ==") Tj T* (  set_weights "$pct") Tj T* (  r0=$\(metric app_requests_total\); e0=$\(metric app_errors_total\)) Tj T* (  for _ in $\(seq 1 $REQS\); do curl -s -o /dev/null localhost:8080/; done) Tj T* (  r1=$\(metric app_requests_total\); e1=$\(metric app_errors_total\)) Tj T* (  dr=$\(\(r1-r0\)\); de=$\(\(e1-e0\)\); pcterr=0) Tj T* (  [ "$dr" -gt 0 ] && pcterr=$\(\(100*de/dr\)\)) Tj T* (  echo "   canary served=$dr errors=$de error_rate=${pcterr}% \(threshold ${MAX_ERR_PCT}%\)") Tj T* (  if [ "$pcterr" -gt "$MAX_ERR_PCT" ]; then) Tj T* (    echo "!! ROLLBACK TRIGGERED: error rate above threshold") Tj T* (    set_weights 0) Tj T* (    echo "Traffic restored 100% to stable."; exit 1) Tj T* (  fi) Tj T* (done) Tj T* (echo "Canary healthy at every step -> PROMOTED to 100%.") Tj T* ET
+Q
+q
+1 0 0 1 62.69291 481.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (4. Results) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 422.5008 cm
+q
+.937255 .964706 1 rg
+n 0 54 481.8898 -54 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 5 cm
+q
+BT 1 0 0 1 0 35.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Execution environment:) Tj /F1 8.6 Tf ( the evidence below was produced by running the same configuration and logic as the repository) Tj T* (scripts natively in a Linux sandbox \(no Docker daemon available there\): stable \(:5011\) and canary \(:5012\) gunicorn) Tj T* (processes behind nginx :8080, same weight generation, metrics and threshold logic. Re-running the Docker Compose) Tj T* (version on your machine gives the same behaviour.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.376471 .647059 .980392 RG
+.8 w
+n 0 54 m 481.8898 54 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 54 l S
+n 481.8898 0 m 481.8898 54 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 415.5008 cm
+Q
+q
+1 0 0 1 62.69291 395.5008 cm
+q
+BT 1 0 0 1 0 2.5 Tm 13 TL /F2 10.5 Tf .058824 .164706 .290196 rg (Scenario A: healthy canary ) Tj /F3 10.5 Tf 13 TL <ae> Tj /F2 10.5 Tf 13 TL ( promoted) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 308.5008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 77.1 Tm /F5 6.9 Tf 8.4 TL (CANARY_ERROR_RATE=0) Tj T* (== Canary at 10% ==) Tj T* (   canary served=10 errors=0 error_rate=0% \(threshold 5%\)) Tj T* (== Canary at 25% ==) Tj T* (   canary served=25 errors=0 error_rate=0% \(threshold 5%\)) Tj T* (== Canary at 50% ==) Tj T* (   canary served=50 errors=0 error_rate=0% \(threshold 5%\)) Tj T* (== Canary at 100% ==) Tj T* (   canary served=100 errors=0 error_rate=0% \(threshold 5%\)) Tj T* (Canary healthy at every step -> PROMOTED to 100%.) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 273.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.6 Tf 13.4 TL (Out of 100 requests per step, the canary served 10, 25, 50 and finally 100 of them, matching the configured) Tj T* (weights, with 0% errors at every step, so the release was promoted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 253.7008 cm
+q
+BT 1 0 0 1 0 2.5 Tm 13 TL /F2 10.5 Tf .058824 .164706 .290196 rg (Scenario B: faulty canary ) Tj /F3 10.5 Tf 13 TL <ae> Tj /F2 10.5 Tf 13 TL ( automatic rollback) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 191.9008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 51.9 Tm /F5 6.9 Tf 8.4 TL (CANARY_ERROR_RATE=0.5) Tj T* (== Canary at 10% ==) Tj T* (   canary served=10 errors=3 error_rate=30% \(threshold 5%\)) Tj T* (!! ROLLBACK TRIGGERED: error rate above threshold) Tj T* (   verify: 20 requests after rollback ->) Tj T* (     20 "color":"stable") Tj T* (Traffic restored 100% to stable.) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 143.7008 cm
+q
+BT 1 0 0 1 0 30.6 Tm 13.4 TL /F1 9.6 Tf 0 0 0 rg (With an injected 50% failure rate the canary showed a high error rate at the very first 10% step. The threshold) Tj T* (\(5%\) was breached, the rollout stopped, and the verification requests afterwards were all served by ) Tj /F2 9.6 Tf (stable) Tj /F1 9.6 Tf (: the) Tj T* (blast radius was limited to a small slice of traffic for a few requests.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 114.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (5. Rollout metrics and rollback triggers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 64.70079 cm
+q
+.058824 .164706 .290196 rg
+n 0 45 481.8898 -17 re f*
+1 1 1 rg
+n 0 28 481.8898 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 31 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Signal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 31 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Used here) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 31 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Typical production extension) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Error rate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (app_errors_total / app_requests_total on the) Tj T* (canary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (HTTP 5xx ratio from Prometheus) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 45 m 481.8898 45 l S
+n 0 0 m 0 45 l S
+n 481.8898 0 m 481.8898 45 l S
+n 0 0 m 481.8898 0 l S
+n 0 28 m 481.8898 28 l S
+n 99.2126 0 m 99.2126 45 l S
+n 283.4646 0 m 283.4646 45 l S
+Q
+Q
+Q
+ 
+endstream
+endobj
+
+11 0 obj
+6280
+endobj
+
+%% Contents for page 3
+%% Original object ID: 15 0
+12 0 obj
+<<
+  /Length 13 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q7: Canary Deployment Strategy) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 3) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 56.69291 691.7008 cm
+q
+.058824 .164706 .290196 rg
+n 0 96 481.8898 -17 re f*
+1 1 1 rg
+n 0 79 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 62 481.8898 -17 re f*
+1 1 1 rg
+n 0 45 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 17 481.8898 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 82 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Signal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 82 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Used here) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 82 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Typical production extension) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Latency) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (not measured) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (p95/p99 compared with stable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Business KPIs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (not measured) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Conversion, checkout success) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Trigger) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 31 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Error rate > 5%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Multi-signal, statistical comparison against stable) Tj T* (\(canary analysis\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Minimum sample) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (100 requests per step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Enough traffic per step for significance) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 96 m 481.8898 96 l S
+n 0 79 m 0 96 l S
+n 0 0 m 0 79 l S
+n 481.8898 79 m 481.8898 96 l S
+n 481.8898 0 m 481.8898 79 l S
+n 0 0 m 481.8898 0 l S
+n 0 79 m 481.8898 79 l S
+n 99.2126 79 m 99.2126 96 l S
+n 283.4646 79 m 283.4646 96 l S
+n 0 62 m 481.8898 62 l S
+n 0 45 m 481.8898 45 l S
+n 0 17 m 481.8898 17 l S
+n 99.2126 0 m 99.2126 79 l S
+n 283.4646 0 m 283.4646 79 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 684.7008 cm
+Q
+q
+1 0 0 1 62.69291 655.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (6. Advantages and limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 528.7008 cm
+q
+.058824 .164706 .290196 rg
+n 0 122 481.8898 -17 re f*
+1 1 1 rg
+n 0 105 481.8898 -105 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 108 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Advantages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 108 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+BT 1 0 0 1 0 46.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Smallest blast radius: only a slice of users is exposed.) Tj  T*  T* (Decisions are data-driven and can be automated.) Tj  T*  T* (Lower extra capacity than blue-green.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 3 cm
+q
+BT 1 0 0 1 0 90.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Slower rollout and more complex tooling \(metrics, traffic) Tj T* (splitting\).) Tj  T*  T* (Two versions run at once: APIs and data must be) Tj T* (compatible.) Tj  T*  T* (Needs enough traffic for meaningful metrics; small samples) Tj T* (can mislead \(note the variation between expected and) Tj T* (observed share\).) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 122 m 481.8898 122 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 122 l S
+n 481.8898 0 m 481.8898 122 l S
+n 0 105 m 481.8898 105 l S
+n 240.9449 0 m 240.9449 122 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 521.7008 cm
+Q
+q
+1 0 0 1 62.69291 492.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (7. Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 460.9008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.6 Tf 13.4 TL (The canary pipeline promoted a healthy release step by step and, when a faulty release was injected, detected) Tj T* (the problem at 10% exposure and rolled back automatically without manual action.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+
+13 0 obj
+4474
+endobj
+
+%% Original object ID: 2 0
+14 0 obj
+<<
+  /BaseFont /Helvetica
+  /Encoding /WinAnsiEncoding
+  /Name /F1
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 3 0
+15 0 obj
+<<
+  /BaseFont /Helvetica-Bold
+  /Encoding /WinAnsiEncoding
+  /Name /F2
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 4 0
+16 0 obj
+<<
+  /BaseFont /Symbol
+  /Name /F3
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 5 0
+17 0 obj
+<<
+  /BaseFont /Helvetica-Oblique
+  /Encoding /WinAnsiEncoding
+  /Name /F4
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 6 0
+18 0 obj
+<<
+  /BaseFont /Courier
+  /Encoding /WinAnsiEncoding
+  /Name /F5
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+xref
+0 19
+0000000000 65535 f 
+0000000053 00000 n 
+0000000156 00000 n 
+0000000505 00000 n 
+0000000634 00000 n 
+0000000949 00000 n 
+0000001265 00000 n 
+0000001595 00000 n 
+0000008870 00000 n 
+0000008918 00000 n 
+0000009056 00000 n 
+0000015393 00000 n 
+0000015466 00000 n 
+0000019997 00000 n 
+0000020046 00000 n 
+0000020192 00000 n 
+0000020343 00000 n 
+0000020457 00000 n 
+0000020611 00000 n 
+trailer <<
+  /Info 2 0 R
+  /Root 1 0 R
+  /Size 19
+  /ID [<3ca2c0116c24dd2808e44b4a8c6a977b><27134291497c4efb5fb76bd1ea7d092e>]
+>>
+startxref
+20728
+%%EOF

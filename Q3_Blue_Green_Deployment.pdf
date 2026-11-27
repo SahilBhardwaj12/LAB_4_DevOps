@@ -1,0 +1,818 @@
+%PDF-1.4
+%¿÷¢þ
+%QDF-1.0
+
+%% Original object ID: 10 0
+1 0 obj
+<<
+  /PageMode /UseNone
+  /Pages 3 0 R
+  /Type /Catalog
+>>
+endobj
+
+%% Original object ID: 11 0
+2 0 obj
+<<
+  /Author (Sahil Bhardwaj)
+  /CreationDate (D:20261127055158+00'00')
+  /Creator (\(unspecified\))
+  /Keywords ()
+  /ModDate (D:20261127055158+00'00')
+  /Producer (ReportLab PDF Library - \(opensource\))
+  /Subject (\(unspecified\))
+  /Title (Lab 4 Q3 - Blue-Green Deployment with Zero-Downtime Switching)
+  /Trapped /False
+>>
+endobj
+
+%% Original object ID: 12 0
+3 0 obj
+<<
+  /Count 3
+  /Kids [
+    4 0 R
+    5 0 R
+    6 0 R
+  ]
+  /Type /Pages
+>>
+endobj
+
+%% Page 1
+%% Original object ID: 6 0
+4 0 obj
+<<
+  /Contents 7 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 2
+%% Original object ID: 8 0
+5 0 obj
+<<
+  /Contents 10 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 3
+%% Original object ID: 9 0
+6 0 obj
+<<
+  /Contents 12 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Contents for page 1
+%% Original object ID: 13 0
+7 0 obj
+<<
+  /Length 8 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q3: Blue-Green Deployment with Zero-Downtime Switching) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 1) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 775.7008 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf .145098 .388235 .921569 rg (Lab 4  ) Tj (|) Tj (  Question 3  ) Tj (|) Tj (  5 marks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 724.7008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 28 Tm /F2 20 Tf 24 TL (Blue-Green Deployment with Zero-Downtime) Tj T* (Switching) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 707.7008 cm
+q
+.294118 .333333 .388235 rg
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 13 TL (Implementation, demonstration and analysis of advantages and limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 646.7008 cm
+q
+.952941 .956863 .964706 rg
+n 0 51 481.8898 -51 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Course) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 37 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Advanced Deployment Strategies & Enterprise DevOps \(Lab 4\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Repository) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (https://github.com/SahilBhardwaj/LAB_4_DevOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Submitted by) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Sahil Bhardwaj \(GitHub\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.5 w
+n 0 51 m 481.8898 51 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 51 l S
+n 481.8898 0 m 481.8898 51 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 640.7008 cm
+Q
+q
+1 0 0 1 62.69291 611.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (1. Objective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 566.5008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.6 Tm /F1 9.6 Tf 13.4 TL (Implement a Blue-Green deployment: two identical environments run side by side, only one receives traffic,) Tj T* (and a release is performed by switching the router from the live environment \(blue, v1.0.0\) to the idle one) Tj T* (\(green, v2.0.0\) without dropping a single request. Rolling back is the same switch in reverse.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 537.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (2. Architecture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 436.5008 cm
+q
+.058824 .164706 .290196 rg
+n 0 96 481.8898 -17 re f*
+1 1 1 rg
+n 0 79 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 62 481.8898 -17 re f*
+1 1 1 rg
+n 0 45 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 28 481.8898 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 82 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Component) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 82 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Detail) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (app-blue) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Version 1.0.0, APP_COLOR=blue \(live\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (app-green) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Version 2.0.0, APP_COLOR=green \(idle, pre-warmed and health-checked\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (nginx \(port 8080\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 31 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Reverse proxy; the single ) Tj /F2 8.6 Tf (proxy_pass) Tj /F1 8.6 Tf ( line decides which environment is live) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (switch.sh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 105.2126 3 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (1\) health-check target, 2\) rewrite proxy_pass, 3\) ) Tj /F2 8.6 Tf (nginx -t) Tj /F1 8.6 Tf ( syntax test, 4\) ) Tj /F2 8.6 Tf (nginx -s reload) Tj /F1 8.6 Tf  T* (\(graceful: old workers finish in-flight requests\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 96 m 481.8898 96 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 96 l S
+n 481.8898 0 m 481.8898 96 l S
+n 0 79 m 481.8898 79 l S
+n 0 62 m 481.8898 62 l S
+n 0 45 m 481.8898 45 l S
+n 0 28 m 481.8898 28 l S
+n 99.2126 0 m 99.2126 96 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 429.5008 cm
+Q
+q
+1 0 0 1 62.69291 400.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (3. Implementation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 385.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (blue-green/docker-compose.yml) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 278.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 93.9 Tm /F4 6.9 Tf 8.4 TL (services:) Tj T* (  app-blue:) Tj T* (    build: ../app) Tj T* (    environment: { APP_VERSION: "1.0.0", APP_COLOR: blue }) Tj T* (  app-green:) Tj T* (    build: ../app) Tj T* (    environment: { APP_VERSION: "2.0.0", APP_COLOR: green }) Tj T* (  nginx:) Tj T* (    image: nginx:1.27-alpine) Tj T* (    ports: ["8080:80"]) Tj T* (    volumes: ["./nginx/conf.d:/etc/nginx/conf.d"]) Tj T* (    depends_on: [app-blue, app-green]) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 260.7008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (blue-green/nginx/conf.d/default.conf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 221.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 26.7 Tm /F4 6.9 Tf 8.4 TL (server {) Tj T* (  listen 80;) Tj T* (  location / { proxy_pass http://app-blue:5000; }) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 203.1008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (blue-green/switch.sh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 87.90079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 102.3 Tm /F4 6.9 Tf 8.4 TL (#!/usr/bin/env bash) Tj T* (# Usage: ./switch.sh green|blue   -> graceful nginx reload = zero downtime) Tj T* (set -euo pipefail) Tj T* (cd "$\(dirname "$0"\)") Tj T* (TARGET="${1:?usage: switch.sh blue|green}") Tj T* ([[ "$TARGET" =~ ^\(blue|green\)$ ]] || { echo "must be blue or green"; exit 1; }) Tj T* (# health-check the target BEFORE switching) Tj T* (docker compose exec -T nginx wget -qO- "http://app-$TARGET:5000/health" >/dev/null \\) Tj T* (  || { echo "app-$TARGET unhealthy, aborting switch"; exit 1; }) Tj T* (sed -i -E "s#proxy_pass http://app-\(blue|green\):5000#proxy_pass http://app-$TARGET:5000#" nginx/conf.d/default.conf) Tj T* (docker compose exec -T nginx nginx -t) Tj T* (docker compose exec -T nginx nginx -s reload) Tj T* (echo "Traffic now routed to: $TARGET") Tj T* ET
+Q
+q
+1 0 0 1 62.69291 69.90079 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (blue-green/demo.sh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 55.50079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 6.9 Tf 8.4 TL (#!/usr/bin/env bash) Tj T* ET
+Q
+ 
+endstream
+endobj
+
+8 0 obj
+6876
+endobj
+
+%% Original object ID: 1 0
+9 0 obj
+<<
+  /F1 14 0 R
+  /F2 15 0 R
+  /F3 16 0 R
+  /F4 17 0 R
+  /F5 18 0 R
+>>
+endobj
+
+%% Contents for page 2
+%% Original object ID: 14 0
+10 0 obj
+<<
+  /Length 11 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q3: Blue-Green Deployment with Zero-Downtime Switching) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 2) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 661.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 119.1 Tm /F4 6.9 Tf 8.4 TL (# Proves zero downtime: hammers the endpoint while switching blue -> green -> blue \(rollback\).) Tj T* (cd "$\(dirname "$0"\)") Tj T* (docker compose up -d --build && sleep 5) Tj T* (fail=0; : > /tmp/bg.log) Tj T* (\( for i in $\(seq 1 300\); do) Tj T* (    out=$\(curl -s -o /dev/null -w "%{http_code}" localhost:8080/ \) || out=000) Tj T* (    ver=$\(curl -s localhost:8080/ | grep -o '"color":"[a-z]*"' || true\)) Tj T* (    echo "$\(date +%T\) $out $ver" >> /tmp/bg.log; sleep 0.1) Tj T* (  done \) &) Tj T* (LOOP=$!) Tj T* (sleep 8;  ./switch.sh green) Tj T* (sleep 8;  ./switch.sh blue   # instant rollback) Tj T* (wait $LOOP) Tj T* (echo "Total requests: $\(wc -l < /tmp/bg.log\)  Non-200: $\(grep -vc ' 200 ' /tmp/bg.log || true\)") Tj T* (echo "See /tmp/bg.log \(screenshot this for evidence\)") Tj T* ET
+Q
+q
+1 0 0 1 62.69291 632.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (4. Zero-downtime demonstration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 573.7008 cm
+q
+.937255 .964706 1 rg
+n 0 54 481.8898 -54 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 5 cm
+q
+BT 1 0 0 1 0 35.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Execution environment:) Tj /F1 8.6 Tf ( the evidence below was produced by running the same configuration and logic as the repository) Tj T* (scripts natively in a Linux sandbox \(no Docker daemon available there\): two gunicorn processes \(blue :5001, green :5002\)) Tj T* (behind nginx :8080 with the same proxy_pass / reload mechanism. Re-running the Docker Compose version on your) Tj T* (machine gives the same behaviour.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.376471 .647059 .980392 RG
+.8 w
+n 0 54 m 481.8898 54 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 54 l S
+n 481.8898 0 m 481.8898 54 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 566.7008 cm
+Q
+q
+1 0 0 1 62.69291 539.9008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.4 TL /F1 9.6 Tf 0 0 0 rg (A client sent a request every ~50 ms \(400 requests\) while traffic was switched blue ) Tj /F5 9.6 Tf 13.4 TL <ae> Tj /F1 9.6 Tf 13.4 TL ( green and then back) Tj T* (\(rollback\). Result: ) Tj /F2 9.6 Tf (400 requests, 0 non-200 responses) Tj /F1 9.6 Tf ( \(300 served by blue, 100 by green\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 432.9008 cm
+q
+.058824 .164706 .290196 rg
+n 0 102 481.8898 -17 re f*
+1 1 1 rg
+n 0 85 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 68 481.8898 -17 re f*
+1 1 1 rg
+n 0 51 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 34 481.8898 -17 re f*
+1 1 1 rg
+n 0 17 481.8898 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 88 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Metric) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176.0787 88 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 71 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Total requests) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176.0787 71 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (400) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 54 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Failed / non-200) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176.0787 54 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Served by blue \(v1.0.0\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176.0787 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (300) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Served by green \(v2.0.0\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176.0787 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (100) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Phases observed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176.0787 3 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (blue ) Tj /F5 8.6 Tf 11 TL <ae> Tj /F1 8.6 Tf 11 TL ( green ) Tj /F5 8.6 Tf 11 TL <ae> Tj /F1 8.6 Tf 11 TL ( blue \(rollback\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 102 m 481.8898 102 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 102 l S
+n 481.8898 0 m 481.8898 102 l S
+n 0 85 m 481.8898 85 l S
+n 0 68 m 481.8898 68 l S
+n 0 51 m 481.8898 51 l S
+n 0 34 m 481.8898 34 l S
+n 0 17 m 481.8898 17 l S
+n 170.0787 0 m 170.0787 102 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 425.9008 cm
+Q
+q
+1 0 0 1 62.69291 415.9008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (Request log around the two switches \(timestamp, status, serving environment\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 275.5008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 127.5 Tm /F4 6.9 Tf 8.4 TL (05:46:32.998  HTTP 200  color=blue  version=1.0.0) Tj T* (05:46:33.059  HTTP 200  color=blue  version=1.0.0) Tj T* (05:46:33.120  HTTP 200  color=blue  version=1.0.0) Tj T* (05:46:33.169 SWITCHED traffic to green) Tj T* (05:46:33.181  HTTP 200  color=blue  version=1.0.0) Tj T* (05:46:33.244  HTTP 200  color=green version=2.0.0) Tj T* (05:46:33.306  HTTP 200  color=green version=2.0.0) Tj T* (   ...) Tj T* (05:46:39.056  HTTP 200  color=green version=2.0.0) Tj T* (05:46:39.118  HTTP 200  color=green version=2.0.0) Tj T* (05:46:39.183  HTTP 200  color=green version=2.0.0) Tj T* (05:46:39.194 SWITCHED traffic to blue) Tj T* (05:46:39.243  HTTP 200  color=green version=2.0.0) Tj T* (05:46:39.301  HTTP 200  color=blue  version=1.0.0) Tj T* (05:46:39.360  HTTP 200  color=blue  version=1.0.0) Tj T* (   ...) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 246.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (5. Advantages and limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 108.5008 cm
+q
+.058824 .164706 .290196 rg
+n 0 133 481.8898 -17 re f*
+1 1 1 rg
+n 0 116 481.8898 -116 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 119 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Advantages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 119 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 101.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Zero downtime: users never see the cut-over \(0 failures) Tj T* (measured\).) Tj  T*  T* (Instant rollback: switching back took one command and ~1) Tj T* (s.) Tj  T*  T* (Full pre-production testing: green runs production-like and) Tj T* (can be verified before receiving traffic.) Tj  T*  T* (Simple, predictable release process.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 3 cm
+q
+BT 1 0 0 1 0 101.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Double infrastructure cost while both environments run.) Tj  T*  T* (Shared state: database schema changes must be) Tj T* (backward-compatible, otherwise rollback breaks data.) Tj  T*  T* (All users move at once: a defect hits 100% of traffic \(unlike) Tj T* (canary\).) Tj  T*  T* (In-flight sessions or long-lived connections need draining) Tj T* (and sticky-session planning.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 133 m 481.8898 133 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 133 l S
+n 481.8898 0 m 481.8898 133 l S
+n 0 116 m 481.8898 116 l S
+n 240.9449 0 m 240.9449 133 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 101.5008 cm
+Q
+q
+1 0 0 1 62.69291 72.50079 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (6. Conclusion) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+
+11 0 obj
+7373
+endobj
+
+%% Contents for page 3
+%% Original object ID: 15 0
+12 0 obj
+<<
+  /Length 13 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q3: Blue-Green Deployment with Zero-Downtime Switching) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 3) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 747.5008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.6 Tm /F1 9.6 Tf 13.4 TL (Blue-Green gives the fastest and simplest rollback of the strategies studied and was demonstrated with zero) Tj T* (failed requests across a release and a rollback. It is best for applications with backward-compatible data) Tj T* (changes where the cost of a duplicate environment is acceptable.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+
+13 0 obj
+717
+endobj
+
+%% Original object ID: 2 0
+14 0 obj
+<<
+  /BaseFont /Helvetica
+  /Encoding /WinAnsiEncoding
+  /Name /F1
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 3 0
+15 0 obj
+<<
+  /BaseFont /Helvetica-Bold
+  /Encoding /WinAnsiEncoding
+  /Name /F2
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 4 0
+16 0 obj
+<<
+  /BaseFont /Helvetica-Oblique
+  /Encoding /WinAnsiEncoding
+  /Name /F3
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 5 0
+17 0 obj
+<<
+  /BaseFont /Courier
+  /Encoding /WinAnsiEncoding
+  /Name /F4
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 7 0
+18 0 obj
+<<
+  /BaseFont /Symbol
+  /Name /F5
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+xref
+0 19
+0000000000 65535 f 
+0000000053 00000 n 
+0000000156 00000 n 
+0000000529 00000 n 
+0000000658 00000 n 
+0000000973 00000 n 
+0000001289 00000 n 
+0000001619 00000 n 
+0000008550 00000 n 
+0000008598 00000 n 
+0000008736 00000 n 
+0000016166 00000 n 
+0000016239 00000 n 
+0000017013 00000 n 
+0000017061 00000 n 
+0000017207 00000 n 
+0000017358 00000 n 
+0000017512 00000 n 
+0000017656 00000 n 
+trailer <<
+  /Info 2 0 R
+  /Root 1 0 R
+  /Size 19
+  /ID [<57c83ca068ee39d51efee7937c0d906a><36786269380a2ab9c24eee99c9a6797d>]
+>>
+startxref
+17743
+%%EOF

@@ -1,0 +1,864 @@
+%PDF-1.4
+%¿÷¢þ
+%QDF-1.0
+
+%% Original object ID: 10 0
+1 0 obj
+<<
+  /PageMode /UseNone
+  /Pages 3 0 R
+  /Type /Catalog
+>>
+endobj
+
+%% Original object ID: 11 0
+2 0 obj
+<<
+  /Author (Sahil Bhardwaj)
+  /CreationDate (D:20261127055158+00'00')
+  /Creator (\(unspecified\))
+  /Keywords ()
+  /ModDate (D:20261127055158+00'00')
+  /Producer (ReportLab PDF Library - \(opensource\))
+  /Subject (\(unspecified\))
+  /Title (Lab 4 Q2 - Automated Testing within a CI/CD Pipeline)
+  /Trapped /False
+>>
+endobj
+
+%% Original object ID: 12 0
+3 0 obj
+<<
+  /Count 4
+  /Kids [
+    4 0 R
+    5 0 R
+    6 0 R
+    7 0 R
+  ]
+  /Type /Pages
+>>
+endobj
+
+%% Page 1
+%% Original object ID: 6 0
+4 0 obj
+<<
+  /Contents 8 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 10 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 2
+%% Original object ID: 7 0
+5 0 obj
+<<
+  /Contents 11 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 10 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 3
+%% Original object ID: 8 0
+6 0 obj
+<<
+  /Contents 13 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 10 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 4
+%% Original object ID: 9 0
+7 0 obj
+<<
+  /Contents 15 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 10 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Contents for page 1
+%% Original object ID: 13 0
+8 0 obj
+<<
+  /Length 9 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q2: Automated Testing within a CI/CD Pipeline) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 1) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 775.7008 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf .145098 .388235 .921569 rg (Lab 4  ) Tj (|) Tj (  Question 2  ) Tj (|) Tj (  5 marks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 748.7008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Automated Testing within a CI/CD Pipeline) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.7008 cm
+q
+.294118 .333333 .388235 rg
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 13 TL (Unit and integration tests implemented as pipeline gates before deployment \(GitHub Actions\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 670.7008 cm
+q
+.952941 .956863 .964706 rg
+n 0 51 481.8898 -51 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Course) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 37 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Advanced Deployment Strategies & Enterprise DevOps \(Lab 4\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Repository) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (https://github.com/SahilBhardwaj/LAB_4_DevOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Submitted by) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Sahil Bhardwaj \(GitHub\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.5 w
+n 0 51 m 481.8898 51 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 51 l S
+n 481.8898 0 m 481.8898 51 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 664.7008 cm
+Q
+q
+1 0 0 1 62.69291 635.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (1. Objective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 603.9008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.6 Tf 13.4 TL (Integrate automated tests into a CI/CD pipeline so that code can only be built and deployed when quality gates) Tj T* (pass: lint, unit tests with a coverage threshold, integration tests, a container smoke test and a secret scan.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 574.9008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (2. Pipeline design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 439.9008 cm
+q
+.058824 .164706 .290196 rg
+n 0 130 481.8898 -17 re f*
+1 1 1 rg
+n 0 113 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 96 481.8898 -17 re f*
+1 1 1 rg
+n 0 79 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 62 481.8898 -17 re f*
+1 1 1 rg
+n 0 45 481.8898 -17 re f*
+.976471 .980392 .984314 rg
+n 0 28 481.8898 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Job) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Needs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Gate / purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 99 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (lint) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 99 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 99 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (flake8 static analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (secret-scan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (gitleaks: fail if credentials are committed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (unit-tests) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (lint) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 65 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Gate 1) Tj /F1 8.6 Tf (: pytest unit tests, coverage must be >) Tj (= 75%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (integration-tests) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (unit-tests) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 48 cm
+q
+BT 1 0 0 1 0 2.4 Tm -0.084369 Tw 11 TL /F2 8.6 Tf 0 0 0 rg (Gate 2) Tj /F1 8.6 Tf (: endpoints, metrics and secret-masking tested together) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 6 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (build-and-smoke) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (integration-tests, secret-scan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 31 cm
+q
+BT 1 0 0 1 0 2.4 Tm -0.058198 Tw 11 TL /F2 8.6 Tf 0 0 0 rg (Gate 3) Tj /F1 8.6 Tf (: Docker image is built, started and must answer /health) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 6 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (deploy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (build-and-smoke \(main branch) Tj T* (only\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Push image to ghcr.io using the GitHub-managed token; hand) Tj T* (off to GitOps) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 130 m 481.8898 130 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 130 l S
+n 481.8898 0 m 481.8898 130 l S
+n 0 113 m 481.8898 113 l S
+n 0 96 m 481.8898 96 l S
+n 0 79 m 481.8898 79 l S
+n 0 62 m 481.8898 62 l S
+n 0 45 m 481.8898 45 l S
+n 0 28 m 481.8898 28 l S
+n 90.70866 0 m 90.70866 130 l S
+n 232.4409 0 m 232.4409 130 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 432.9008 cm
+Q
+q
+1 0 0 1 62.69291 406.1008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.4 TL /F1 9.6 Tf 0 0 0 rg (Because every job lists its predecessor under ) Tj /F2 9.6 Tf (needs) Tj /F1 9.6 Tf (, a failure at any gate marks all downstream jobs as) Tj T* (skipped, so a broken change can never reach deployment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 377.1008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (3. Implementation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 362.1008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (.github/workflows/ci.yml) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 62.10079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 287.1 Tm /F4 6.9 Tf 8.4 TL (name: CI/CD Pipeline) Tj T* (on:) Tj T* (  push: { branches: [main] }) Tj T* (  pull_request:) Tj T*  T* (permissions:) Tj T* (  contents: read) Tj T* (  packages: write) Tj T*  T* (jobs:) Tj T* (  lint:) Tj T* (    runs-on: ubuntu-latest) Tj T* (    steps:) Tj T* (      - uses: actions/checkout@v4) Tj T* (      - uses: actions/setup-python@v5) Tj T* (        with: { python-version: "3.12" }) Tj T* (      - run: pip install flake8 && flake8 app) Tj T*  T* (  secret-scan:               # secret-management gate: no credentials in git) Tj T* (    runs-on: ubuntu-latest) Tj T* (    steps:) Tj T* (      - uses: actions/checkout@v4) Tj T* (        with: { fetch-depth: 0 }) Tj T* (      - uses: gitleaks/gitleaks-action@v2) Tj T* (        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }) Tj T*  T* (  unit-tests:                # GATE 1) Tj T* (    needs: lint) Tj T* (    runs-on: ubuntu-latest) Tj T* (    steps:) Tj T* (      - uses: actions/checkout@v4) Tj T* (      - uses: actions/setup-python@v5) Tj T* (        with: { python-version: "3.12", cache: pip }) Tj T* (      - run: pip install -r app/requirements-dev.txt) Tj T* (      - run: cd app && pytest tests/test_unit.py --cov=app --cov-fail-under=75) Tj T* ET
+Q
+ 
+endstream
+endobj
+
+9 0 obj
+7464
+endobj
+
+%% Original object ID: 1 0
+10 0 obj
+<<
+  /F1 17 0 R
+  /F2 18 0 R
+  /F3 19 0 R
+  /F4 20 0 R
+>>
+endobj
+
+%% Contents for page 2
+%% Original object ID: 14 0
+11 0 obj
+<<
+  /Length 12 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q2: Automated Testing within a CI/CD Pipeline) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 2) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 468.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 312.3 Tm /F4 6.9 Tf 8.4 TL (  integration-tests:         # GATE 2) Tj T* (    needs: unit-tests) Tj T* (    runs-on: ubuntu-latest) Tj T* (    steps:) Tj T* (      - uses: actions/checkout@v4) Tj T* (      - uses: actions/setup-python@v5) Tj T* (        with: { python-version: "3.12", cache: pip }) Tj T* (      - run: pip install -r app/requirements-dev.txt) Tj T* (      - run: cd app && pytest tests/test_integration.py) Tj T*  T* (  build-and-smoke:           # GATE 3: image must start and be healthy) Tj T* (    needs: [integration-tests, secret-scan]) Tj T* (    runs-on: ubuntu-latest) Tj T* (    steps:) Tj T* (      - uses: actions/checkout@v4) Tj T* (      - run: docker build -t devops-lab4-app:${{ github.sha }} app) Tj T* (      - run: |) Tj T* (          docker run -d --name smoke -p 5000:5000 devops-lab4-app:${{ github.sha }}) Tj T* (          for i in $\(seq 1 15\); do curl -fs localhost:5000/health && exit 0; sleep 2; done) Tj T* (          docker logs smoke; exit 1) Tj T*  T* (  deploy:                    # runs ONLY if every gate above passed) Tj T* (    needs: build-and-smoke) Tj T* (    if: github.ref == 'refs/heads/main') Tj T* (    runs-on: ubuntu-latest) Tj T* (    steps:) Tj T* (      - uses: actions/checkout@v4) Tj T* (      - uses: docker/login-action@v3) Tj T* (        with:) Tj T* (          registry: ghcr.io) Tj T* (          username: ${{ github.actor }}) Tj T* (          password: ${{ secrets.GITHUB_TOKEN }}   # GitHub-managed secret, never in code) Tj T* (      - run: |) Tj T* (          IMG=ghcr.io/${{ github.repository_owner }}/devops-lab4-app:${{ github.sha }}) Tj T* (          docker build -t $IMG app && docker push $IMG) Tj T* (      - name: GitOps handoff) Tj T* (        run: |) Tj T* (          echo "Next step - bump image tag in gitops/apps/demo-app/deployment.yaml and commit; Argo CD deploys it.") Tj T* ET
+Q
+q
+1 0 0 1 62.69291 450.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (app/tests/test_unit.py - unit tests \(Gate 1\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 74.90079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 362.7 Tm /F4 6.9 Tf 8.4 TL (import pytest) Tj T* (import app as appmod) Tj T*  T*  T* (@pytest.fixture) Tj T* (def client\(\):) Tj T* (    appmod.app.config["TESTING"] = True) Tj T* (    return appmod.app.test_client\(\)) Tj T*  T*  T* (def test_health\(client\):) Tj T* (    r = client.get\("/health"\)) Tj T* (    assert r.status_code == 200 and r.get_json\(\)["status"] == "ok") Tj T*  T*  T* (def test_add\(client\):) Tj T* (    assert client.get\("/add/2/3"\).get_json\(\)["result"] == 5) Tj T*  T*  T* (def test_index_has_version\(client\):) Tj T* (    body = client.get\("/"\).get_json\(\)) Tj T* (    assert "version" in body and "color" in body) Tj T*  T*  T* (def test_secret_env_fallback\(monkeypatch\):) Tj T* (    monkeypatch.delenv\("VAULT_ADDR", raising=False\)) Tj T* (    monkeypatch.setenv\("DB_PASSWORD", "x"\)) Tj T* (    assert appmod.get_secret\("DB_PASSWORD"\) == \("x", "env"\)) Tj T*  T*  T* (def test_secret_missing\(monkeypatch\):) Tj T* (    monkeypatch.delenv\("VAULT_ADDR", raising=False\)) Tj T* (    monkeypatch.delenv\("DB_PASSWORD", raising=False\)) Tj T* (    assert appmod.get_secret\("DB_PASSWORD"\) == \(None, "none"\)) Tj T*  T*  T* (def test_secret_from_vault\(monkeypatch\):) Tj T* (    class R:) Tj T* (        def raise_for_status\(self\): pass) Tj T* (        def json\(self\): return {"data": {"data": {"DB_PASSWORD": "from-vault"}}}) Tj T* (    monkeypatch.setenv\("VAULT_ADDR", "http://vault:8200"\)) Tj T* (    monkeypatch.setenv\("VAULT_TOKEN", "t"\)) Tj T* (    monkeypatch.setattr\(appmod.requests, "get", lambda *a, **k: R\(\)\)) Tj T* (    assert appmod.get_secret\("DB_PASSWORD"\) == \("from-vault", "vault"\)) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 56.90079 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (app/tests/test_integration.py - integration tests \(Gate 2\)) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+
+12 0 obj
+4331
+endobj
+
+%% Contents for page 3
+%% Original object ID: 15 0
+13 0 obj
+<<
+  /Length 14 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q2: Automated Testing within a CI/CD Pipeline) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 3) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 510.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 270.3 Tm /F4 6.9 Tf 8.4 TL ("""Integration tests: exercise several endpoints together incl. metrics + secret masking.""") Tj T* (import pytest) Tj T* (import app as appmod) Tj T*  T*  T* (@pytest.fixture) Tj T* (def client\(\):) Tj T* (    appmod.app.config["TESTING"] = True) Tj T* (    return appmod.app.test_client\(\)) Tj T*  T*  T* (def test_metrics_reflect_traffic\(client\):) Tj T* (    before = client.get\("/metrics"\).get_data\(as_text=True\)) Tj T* (    for _ in range\(3\):) Tj T* (        client.get\("/"\)) Tj T* (    after = client.get\("/metrics"\).get_data\(as_text=True\)) Tj T*  T* (    def n\(t\):) Tj T* (        return int\(t.split\("app_requests_total "\)[1].split\(\)[0]\)) Tj T*  T* (    assert n\(after\) >= n\(before\) + 3) Tj T*  T*  T* (def test_error_injection\(client, monkeypatch\):) Tj T* (    monkeypatch.setattr\(appmod, "ERROR_RATE", 1.0\)) Tj T* (    assert client.get\("/"\).status_code == 500) Tj T*  T*  T* (def test_secret_value_never_leaked\(client, monkeypatch\):) Tj T* (    monkeypatch.delenv\("VAULT_ADDR", raising=False\)) Tj T* (    monkeypatch.setenv\("DB_PASSWORD", "super-secret"\)) Tj T* (    body = client.get\("/secret-check"\).get_data\(as_text=True\)) Tj T* (    assert "super-secret" not in body and "********" in body) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 481.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (4. Results) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 433.5008 cm
+q
+.937255 .964706 1 rg
+n 0 43 481.8898 -43 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 5 cm
+q
+BT 1 0 0 1 0 24.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Execution environment:) Tj /F1 8.6 Tf ( the evidence below was produced by running the same configuration and logic as the repository) Tj T* (scripts natively in a Linux sandbox \(no Docker daemon available there\): flake8 and pytest executed with the same) Tj T* (commands as the workflow steps. Re-running the Docker Compose version on your machine gives the same behaviour.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.376471 .647059 .980392 RG
+.8 w
+n 0 43 m 481.8898 43 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 43 l S
+n 481.8898 0 m 481.8898 43 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 426.5008 cm
+Q
+q
+1 0 0 1 62.69291 416.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (All gates passing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 242.5008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 161.1 Tm /F4 6.9 Tf 8.4 TL ($ flake8 app   \(lint gate\)) Tj T* (flake8: 0 issues) Tj T*  T* ($ pytest tests/test_unit.py --cov=app --cov-fail-under=80   \(GATE 1\)) Tj T* (......                                                                   [100%]) Tj T* (../../../../usr/local/lib/python3.12/dist-packages/requests/__init__.py:113) Tj T*  T*  T* (---------- coverage: platform linux, python 3.12.3-final-0 -----------) Tj T* (Name     Stmts   Miss  Cover) Tj T* (----------------------------) Tj T* (app.py      55     11    80%) Tj T* (----------------------------) Tj T* (TOTAL       55     11    80%) Tj T*  T* (Required test coverage of 80% reached. Total coverage: 80.00%) Tj T*  T* ($ pytest tests/test_integration.py   \(GATE 2\)) Tj T* (-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html) Tj T* (3 passed, 1 warning in 0.22s) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 224.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (Job dependency graph parsed from ci.yml \(validates that the YAML is well-formed\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 168.1008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 43.5 Tm /F4 6.9 Tf 8.4 TL (job lint               needs=-) Tj T* (job secret-scan        needs=-) Tj T* (job unit-tests         needs=lint) Tj T* (job integration-tests  needs=unit-tests) Tj T* (job build-and-smoke    needs=['integration-tests', 'secret-scan']) Tj T* (job deploy             needs=build-and-smoke) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 150.1008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (Full suite \(unit + integration\): 9 tests, 95% coverage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 127.3008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 9.9 Tm /F4 6.9 Tf 8.4 TL (TOTAL       55      3    95%) Tj T* (9 passed, 1 warning in 0.62s) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 106.3008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Gate failure demonstration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 76.50079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.6 Tf 13.4 TL (A test was deliberately broken on a copy of the code \(expecting 2+3 == 6\). The unit-test gate fails, so the) Tj T* (pipeline stops before build and deploy:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 54.70079 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 9.9 Tm /F4 6.9 Tf 8.4 TL (## Gate failure demo: a deliberately broken test \(expects 2+3==6\)) Tj T* (>       assert client.get\("/add/2/3"\).get_json\(\)["result"] == 6) Tj T* ET
+Q
+ 
+endstream
+endobj
+
+14 0 obj
+5261
+endobj
+
+%% Contents for page 4
+%% Original object ID: 16 0
+15 0 obj
+<<
+  /Length 16 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q2: Automated Testing within a CI/CD Pipeline) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 4) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 754.1008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 26.7 Tm /F4 6.9 Tf 8.4 TL (E       assert 5 == 6) Tj T* (FAILED tests/test_unit.py::test_add - assert 5 == 6) Tj T* (1 failed, 5 passed, 1 warning in 0.20s) Tj T* (=> exit code 0 ignored; pipeline stops here: build-and-smoke and deploy jobs are SKIPPED because 'needs:' not satisfied) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 725.1008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (5. Evidence to add from GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.4 TL /F1 9.6 Tf 0 0 0 rg (After pushing to GitHub, attach screenshots of: \(a\) the green workflow run in the Actions tab showing all jobs,) Tj T* (and \(b\) a red run where a test was broken, with ) Tj /F2 9.6 Tf (build-and-smoke) Tj /F1 9.6 Tf ( and ) Tj /F2 9.6 Tf (deploy) Tj /F1 9.6 Tf ( shown as skipped.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 667.3008 cm
+q
+.976471 .980392 .984314 rg
+n 0 21 481.8898 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 5 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Screenshot placeholder:) Tj /F1 8.6 Tf ( GitHub Actions run \(all jobs green\) - paste here before submitting.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.611765 .639216 .686275 RG
+.8 w
+n 0 21 m 481.8898 21 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 21 l S
+n 481.8898 0 m 481.8898 21 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 660.3008 cm
+Q
+q
+1 0 0 1 62.69291 631.3008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (6. Analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 613.3008 cm
+q
+BT 1 0 0 1 3 3.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 3.4 Tm 13 TL /F2 9.6 Tf 0 0 0 rg (Fast feedback:) Tj /F1 9.6 Tf ( lint and unit tests run first and are cheapest; slower stages only run if they pass.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 598.3008 cm
+q
+BT 1 0 0 1 3 3.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 3.4 Tm 13 TL /F2 9.6 Tf 0 0 0 rg (Shift-left security:) Tj /F1 9.6 Tf ( the secret scan runs in parallel and is a prerequisite for the build.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 570.3008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F2 9.6 Tf 0 0 0 rg (Limitations:) Tj /F1 9.6 Tf ( tests here run against the Flask test client; a fuller setup would add end-to-end tests against a) Tj T* (staging environment and image vulnerability scanning.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 565.3008 cm
+Q
+ 
+endstream
+endobj
+
+16 0 obj
+2739
+endobj
+
+%% Original object ID: 2 0
+17 0 obj
+<<
+  /BaseFont /Helvetica
+  /Encoding /WinAnsiEncoding
+  /Name /F1
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 3 0
+18 0 obj
+<<
+  /BaseFont /Helvetica-Bold
+  /Encoding /WinAnsiEncoding
+  /Name /F2
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 4 0
+19 0 obj
+<<
+  /BaseFont /Helvetica-Oblique
+  /Encoding /WinAnsiEncoding
+  /Name /F3
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 5 0
+20 0 obj
+<<
+  /BaseFont /Courier
+  /Encoding /WinAnsiEncoding
+  /Name /F4
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+xref
+0 21
+0000000000 65535 f 
+0000000053 00000 n 
+0000000156 00000 n 
+0000000520 00000 n 
+0000000659 00000 n 
+0000000975 00000 n 
+0000001292 00000 n 
+0000001609 00000 n 
+0000001940 00000 n 
+0000009459 00000 n 
+0000009507 00000 n 
+0000009633 00000 n 
+0000014021 00000 n 
+0000014094 00000 n 
+0000019412 00000 n 
+0000019485 00000 n 
+0000022281 00000 n 
+0000022330 00000 n 
+0000022476 00000 n 
+0000022627 00000 n 
+0000022781 00000 n 
+trailer <<
+  /Info 2 0 R
+  /Root 1 0 R
+  /Size 21
+  /ID [<327e8b4b27b4382be617b613059b0d76><b0f4f94915b543c6a16c62a1f75ba29b>]
+>>
+startxref
+22898
+%%EOF

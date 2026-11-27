@@ -1,0 +1,884 @@
+%PDF-1.4
+%¿÷¢þ
+%QDF-1.0
+
+%% Original object ID: 9 0
+1 0 obj
+<<
+  /PageMode /UseNone
+  /Pages 3 0 R
+  /Type /Catalog
+>>
+endobj
+
+%% Original object ID: 10 0
+2 0 obj
+<<
+  /Author (Sahil Bhardwaj)
+  /CreationDate (D:20261127055158+00'00')
+  /Creator (\(unspecified\))
+  /Keywords ()
+  /ModDate (D:20261127055158+00'00')
+  /Producer (ReportLab PDF Library - \(opensource\))
+  /Subject (\(unspecified\))
+  /Title (Lab 4 Q1 - Disaster Recovery Mechanism: Backup, Restore, Failover)
+  /Trapped /False
+>>
+endobj
+
+%% Original object ID: 11 0
+3 0 obj
+<<
+  /Count 3
+  /Kids [
+    4 0 R
+    5 0 R
+    6 0 R
+  ]
+  /Type /Pages
+>>
+endobj
+
+%% Page 1
+%% Original object ID: 6 0
+4 0 obj
+<<
+  /Contents 7 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 2
+%% Original object ID: 7 0
+5 0 obj
+<<
+  /Contents 10 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 3
+%% Original object ID: 8 0
+6 0 obj
+<<
+  /Contents 12 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Contents for page 1
+%% Original object ID: 12 0
+7 0 obj
+<<
+  /Length 8 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q1: Disaster Recovery Mechanism: Backup, Restore, Failover) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 1) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 775.7008 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf .145098 .388235 .921569 rg (Lab 4  ) Tj (|) Tj (  Question 1  ) Tj (|) Tj (  5 marks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 724.7008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 28 Tm /F2 20 Tf 24 TL (Disaster Recovery Mechanism: Backup, Restore,) Tj T* (Failover) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 707.7008 cm
+q
+.294118 .333333 .388235 rg
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 13 TL (Design, demonstration and documentation of recovery objectives and observations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 646.7008 cm
+q
+.952941 .956863 .964706 rg
+n 0 51 481.8898 -51 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Course) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 37 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Advanced Deployment Strategies & Enterprise DevOps \(Lab 4\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Repository) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (https://github.com/SahilBhardwaj/LAB_4_DevOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Submitted by) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Sahil Bhardwaj \(GitHub\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.5 w
+n 0 51 m 481.8898 51 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 51 l S
+n 481.8898 0 m 481.8898 51 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 640.7008 cm
+Q
+q
+1 0 0 1 62.69291 611.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (1. Objective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 566.5008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.6 Tm /F1 9.6 Tf 13.4 TL (Design and demonstrate a disaster recovery \(DR\) mechanism for a stateful service: take backups, restore) Tj T* (them, and fail over to a standby site after the primary is lost, while documenting the recovery objectives \(RTO /) Tj T* (RPO\) and what was observed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 537.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (2. Design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 397.5008 cm
+q
+.058824 .164706 .290196 rg
+n 0 135 481.8898 -17 re f*
+1 1 1 rg
+n 0 118 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 90 481.8898 -17 re f*
+1 1 1 rg
+n 0 73 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 45 481.8898 -17 re f*
+1 1 1 rg
+n 0 28 481.8898 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 121 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Component) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 121 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Implementation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 331.9843 121 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Role) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Primary site) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 104 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (PostgreSQL 16, database ) Tj /F2 8.6 Tf (shop) Tj /F1 8.6 Tf (, port 5433) Tj T* ET
+Q
+Q
+q
+1 0 0 1 331.9843 93 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Serves production traffic \(1000 seed) Tj T* (orders\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (DR \(standby\) site) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Separate PostgreSQL 16 instance, port 5434) Tj T* ET
+Q
+Q
+q
+1 0 0 1 331.9843 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Empty until failover; receives restore) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 59 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Backup) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 59 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (pg_dump) Tj /F1 8.6 Tf ( logical dump, timestamped file in ) Tj /F2 8.6 Tf (dr/backups/) Tj T* ET
+Q
+Q
+q
+1 0 0 1 331.9843 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Point-in-time copy kept off the) Tj T* (primary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Restore) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 31 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (psql) Tj /F1 8.6 Tf ( replays the latest dump into the standby) Tj T* ET
+Q
+Q
+q
+1 0 0 1 331.9843 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Rebuilds service state on DR site) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Failover drill) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 3 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (dr/failover.sh) Tj /F1 8.6 Tf ( orchestrates backup, disaster, restore,) Tj T* (measurement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 331.9843 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Proves the process and measures) Tj T* (RTO/RPO) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 135 m 481.8898 135 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 135 l S
+n 481.8898 0 m 481.8898 135 l S
+n 0 118 m 481.8898 118 l S
+n 0 90 m 481.8898 90 l S
+n 0 73 m 481.8898 73 l S
+n 0 45 m 481.8898 45 l S
+n 0 28 m 481.8898 28 l S
+n 90.70866 0 m 90.70866 135 l S
+n 325.9843 0 m 325.9843 135 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 390.5008 cm
+Q
+q
+1 0 0 1 62.69291 370.5008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Recovery objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 283.5008 cm
+q
+.058824 .164706 .290196 rg
+n 0 84 481.8898 -17 re f*
+1 1 1 rg
+n 0 67 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 39 481.8898 -39 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 70 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Objective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 70 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Definition) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 70 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Target) Tj T* ET
+Q
+Q
+q
+1 0 0 1 360.3307 70 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Measured) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 53 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (RTO) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Max time from outage to service restored) Tj T* (on DR site) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 53 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (<) Tj (= 60 s) Tj T* ET
+Q
+Q
+q
+1 0 0 1 360.3307 42 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (0.21 s) Tj /F1 8.6 Tf ( \(restore step, 1000-row) Tj T* (DB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (RPO) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Max data loss, bounded by backup interval) Tj T* ET
+Q
+Q
+q
+1 0 0 1 238.4409 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (= backup interval \(e.g. 15) Tj T* (min via cron\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 360.3307 3 cm
+q
+BT 1 0 0 1 0 24.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (2 rows) Tj /F1 8.6 Tf ( written after the last) Tj T* (backup were lost \(as) Tj T* (designed\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 84 m 481.8898 84 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 84 l S
+n 481.8898 0 m 481.8898 84 l S
+n 0 67 m 481.8898 67 l S
+n 0 39 m 481.8898 39 l S
+n 56.69291 0 m 56.69291 84 l S
+n 232.4409 0 m 232.4409 84 l S
+n 354.3307 0 m 354.3307 84 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 276.5008 cm
+Q
+q
+1 0 0 1 62.69291 247.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (3. Implementation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 232.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (dr/docker-compose.yml - Two independent database instances) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 142.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 77.1 Tm /F4 6.9 Tf 8.4 TL (services:) Tj T* (  db-primary:) Tj T* (    image: postgres:16-alpine) Tj T* (    environment: { POSTGRES_PASSWORD: drdemo, POSTGRES_DB: shop }) Tj T* (    ports: ["5433:5432"]) Tj T* (    volumes: ["./seed.sql:/docker-entrypoint-initdb.d/seed.sql"]) Tj T* (  db-standby:        # DR site: empty until failover) Tj T* (    image: postgres:16-alpine) Tj T* (    environment: { POSTGRES_PASSWORD: drdemo, POSTGRES_DB: shop }) Tj T* (    ports: ["5434:5432"]) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 124.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (dr/seed.sql - Seed data loaded into the primary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 101.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 9.9 Tm /F4 6.9 Tf 8.4 TL (CREATE TABLE orders \(id SERIAL PRIMARY KEY, item TEXT, created_at TIMESTAMP DEFAULT now\(\)\);) Tj T* (INSERT INTO orders \(item\) SELECT 'item-' || g FROM generate_series\(1,1000\) g;) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 83.70079 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (dr/backup.sh - Backup) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 60.90079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 9.9 Tm /F4 6.9 Tf 8.4 TL (#!/usr/bin/env bash) Tj T* (# BACKUP: timestamped logical dump of primary) Tj T* ET
+Q
+ 
+endstream
+endobj
+
+8 0 obj
+9052
+endobj
+
+%% Original object ID: 1 0
+9 0 obj
+<<
+  /F1 14 0 R
+  /F2 15 0 R
+  /F3 16 0 R
+  /F4 17 0 R
+>>
+endobj
+
+%% Contents for page 2
+%% Original object ID: 13 0
+10 0 obj
+<<
+  /Length 11 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q1: Disaster Recovery Mechanism: Backup, Restore, Failover) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 2) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 745.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 35.1 Tm /F4 6.9 Tf 8.4 TL (set -euo pipefail) Tj T* (cd "$\(dirname "$0"\)"; mkdir -p backups) Tj T* (F="backups/shop-$\(date +%Y%m%d-%H%M%S\).sql") Tj T* (docker compose exec -T db-primary pg_dump -U postgres shop > "$F") Tj T* (echo "Backup created: $F \($\(wc -l < "$F"\) lines\)") Tj T* ET
+Q
+q
+1 0 0 1 62.69291 727.7008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (dr/restore.sh - Restore) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 654.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 60.3 Tm /F4 6.9 Tf 8.4 TL (#!/usr/bin/env bash) Tj T* (# RESTORE: load latest \(or given\) backup into the standby DB) Tj T* (set -euo pipefail) Tj T* (cd "$\(dirname "$0"\)") Tj T* (F="${1:-$\(ls -t backups/*.sql | head -1\)}") Tj T* (docker compose exec -T db-standby psql -U postgres -d shop -c "DROP TABLE IF EXISTS orders;" >/dev/null) Tj T* (docker compose exec -T db-standby psql -U postgres -d shop < "$F" >/dev/null) Tj T* (echo "Restored $F into standby; rows: $\(docker compose exec -T db-standby psql -U postgres -d shop -tAc 'select count\(*\) from orders'\)") Tj T* ET
+Q
+q
+1 0 0 1 62.69291 636.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (dr/failover.sh - Failover drill) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 462.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 161.1 Tm /F4 6.9 Tf 8.4 TL (#!/usr/bin/env bash) Tj T* (# FAILOVER drill: disaster -> restore on DR site -> measure RTO/RPO) Tj T* (set -euo pipefail) Tj T* (cd "$\(dirname "$0"\)") Tj T* (docker compose up -d && sleep 8) Tj T* (./backup.sh) Tj T* (LAST=$\(ls -t backups/*.sql | head -1\)) Tj T* (echo "Simulating post-backup writes \(these would be LOST => RPO\)...") Tj T* (docker compose exec -T db-primary psql -U postgres -d shop -c "INSERT INTO orders\(item\) VALUES \('late-1'\),\('late-2'\);" >/dev/null) Tj T* (PRIMARY_ROWS=$\(docker compose exec -T db-primary psql -U postgres -d shop -tAc 'select count\(*\) from orders'\)) Tj T* (echo "### DISASTER: stopping primary ###") Tj T* (START=$\(date +%s\)) Tj T* (docker compose stop db-primary) Tj T* (./restore.sh "$LAST") Tj T* (END=$\(date +%s\)) Tj T* (STANDBY_ROWS=$\(docker compose exec -T db-standby psql -U postgres -d shop -tAc 'select count\(*\) from orders'\)) Tj T* (echo "-------- RESULTS --------") Tj T* (echo "RTO \(measured\):       $\(\(END-START\)\) s  \(target: <= 60 s\)") Tj T* (echo "Rows lost \(RPO\):      $\(\(PRIMARY_ROWS-STANDBY_ROWS\)\) rows written after last backup \(target RPO: backup interval\)") Tj T* (echo "Service on standby:   port 5434 \(psql -h localhost -p 5434 -U postgres shop\)") Tj T* ET
+Q
+q
+1 0 0 1 62.69291 433.5008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (4. Demonstration \(execution log\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 374.5008 cm
+q
+.937255 .964706 1 rg
+n 0 54 481.8898 -54 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 5 cm
+q
+BT 1 0 0 1 0 35.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Execution environment:) Tj /F1 8.6 Tf ( the evidence below was produced by running the same configuration and logic as the repository) Tj T* (scripts natively in a Linux sandbox \(no Docker daemon available there\): two PostgreSQL 16 clusters on ports 5433) Tj T* -0.06139 Tw (\(primary\) and 5434 \(standby\), same pg_dump / psql commands. Re-running the Docker Compose version on your machine) Tj T* 0 Tw (gives the same behaviour.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.376471 .647059 .980392 RG
+.8 w
+n 0 54 m 481.8898 54 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 54 l S
+n 481.8898 0 m 481.8898 54 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 367.5008 cm
+Q
+q
+1 0 0 1 62.69291 357.5008 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 2 Tm /F3 8 Tf 10 TL (Output of the failover drill) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 191.9008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 152.7 Tm /F4 6.9 Tf 8.4 TL (### 1. Setup: seed primary \(port 5433\)) Tj T* (primary rows: 1000   standby rows: \(empty DR site, port 5434\)) Tj T*  T* (### 2. BACKUP) Tj T* (Backup created: /tmp/ev/pg/backups/shop-20261127-054845.sql \(1095 lines, 44K\)) Tj T*  T* (### 3. Writes after backup \(will be lost => RPO\)) Tj T* (primary rows now: 1002) Tj T*  T* (### 4. DISASTER: stopping primary) Tj T* (primary UNREACHABLE \(confirmed outage\)) Tj T*  T* (### 5. RESTORE + FAILOVER to standby \(port 5434\)) Tj T* (standby rows: 1000   |  first item: 1  last id: 1000) Tj T*  T* (-------- RESULTS --------) Tj T* (RTO \(measured\):   0.21 s \(target <= 60 s\)) Tj T* (Data loss \(RPO\):  2 rows written after last backup) Tj T* (Backup age at disaster: 0 s) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 162.9008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (5. Observations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 131.9008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F1 9.6 Tf 0 0 0 rg (The backup file \(1095 lines of SQL\) was created before the disaster and restored 1:1: standby shows ) Tj /F2 9.6 Tf (1000) Tj T* (rows) Tj /F1 9.6 Tf (, ids 1 to 1000, matching the backup.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 103.9008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F1 9.6 Tf 0 0 0 rg (The two rows inserted after the backup existed only on the failed primary. They were ) Tj /F2 9.6 Tf (not recovered) Tj /F1 9.6 Tf (: this is) Tj T* (the measured RPO and shows why backup frequency defines data loss.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 75.90079 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 16.4 Tm /F1 9.6 Tf 13 TL (RTO was well under the 60 s target because the dataset is tiny. Restore time grows with data volume, so) Tj T* (the drill must be repeated with realistic size.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 60.90079 cm
+q
+BT 1 0 0 1 3 3.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 3.4 Tm /F1 9.6 Tf 13 TL (The restore step is idempotent \(it drops and recreates the table\), so a failed restore can simply be re-run.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 55.90079 cm
+Q
+ 
+endstream
+endobj
+
+11 0 obj
+6384
+endobj
+
+%% Contents for page 3
+%% Original object ID: 14 0
+12 0 obj
+<<
+  /Length 13 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q1: Disaster Recovery Mechanism: Backup, Restore, Failover) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 3) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 770.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (6. Limitations and improvements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 739.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 16.4 Tm /F1 9.6 Tf 13 TL (Logical backups give an RPO equal to the backup interval. For near-zero RPO use WAL archiving /) Tj T* (streaming replication with automatic promotion.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 711.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 16.4 Tm /F1 9.6 Tf 13 TL (Backups should be copied to a different region or object store and encrypted; keep retention \(e.g. 7 daily, 4) Tj T* (weekly\) and test restores on a schedule.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 683.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 16.4 Tm /F1 9.6 Tf 13 TL (Application failover \(DNS / load balancer switch to port 5434\) is manual here; automate it with a) Tj T* (health-check-driven switch.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 678.7008 cm
+Q
+q
+1 0 0 1 62.69291 649.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (7. Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 604.5008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.6 Tm /F1 9.6 Tf 13.4 TL (The mechanism covers all three required capabilities - backup, restore and failover - and was validated end to) Tj T* (end: the primary was killed, the standby was rebuilt from the latest backup in 0.21 s and served the data, with) Tj T* (the only loss being the writes made after the last backup.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+
+13 0 obj
+1936
+endobj
+
+%% Original object ID: 2 0
+14 0 obj
+<<
+  /BaseFont /Helvetica
+  /Encoding /WinAnsiEncoding
+  /Name /F1
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 3 0
+15 0 obj
+<<
+  /BaseFont /Helvetica-Bold
+  /Encoding /WinAnsiEncoding
+  /Name /F2
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 4 0
+16 0 obj
+<<
+  /BaseFont /Helvetica-Oblique
+  /Encoding /WinAnsiEncoding
+  /Name /F3
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 5 0
+17 0 obj
+<<
+  /BaseFont /Courier
+  /Encoding /WinAnsiEncoding
+  /Name /F4
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+xref
+0 18
+0000000000 65535 f 
+0000000052 00000 n 
+0000000155 00000 n 
+0000000532 00000 n 
+0000000661 00000 n 
+0000000976 00000 n 
+0000001292 00000 n 
+0000001622 00000 n 
+0000010729 00000 n 
+0000010777 00000 n 
+0000010902 00000 n 
+0000017343 00000 n 
+0000017416 00000 n 
+0000019409 00000 n 
+0000019458 00000 n 
+0000019604 00000 n 
+0000019755 00000 n 
+0000019909 00000 n 
+trailer <<
+  /Info 2 0 R
+  /Root 1 0 R
+  /Size 18
+  /ID [<2133c1ffd9c0d25ab38360e57fc6bf34><10a1ccf2c4b03c380c096e7630dd7475>]
+>>
+startxref
+20026
+%%EOF

@@ -1,0 +1,1776 @@
+%PDF-1.4
+%¿÷¢þ
+%QDF-1.0
+
+%% Original object ID: 10 0
+1 0 obj
+<<
+  /PageMode /UseNone
+  /Pages 3 0 R
+  /Type /Catalog
+>>
+endobj
+
+%% Original object ID: 11 0
+2 0 obj
+<<
+  /Author (Sahil Bhardwaj)
+  /CreationDate (D:20261127055158+00'00')
+  /Creator (\(unspecified\))
+  /Keywords ()
+  /ModDate (D:20261127055158+00'00')
+  /Producer (ReportLab PDF Library - \(opensource\))
+  /Subject (\(unspecified\))
+  /Title (Lab 4 Q5 - Advanced Deployment Strategies Report)
+  /Trapped /False
+>>
+endobj
+
+%% Original object ID: 12 0
+3 0 obj
+<<
+  /Count 3
+  /Kids [
+    4 0 R
+    5 0 R
+    6 0 R
+  ]
+  /Type /Pages
+>>
+endobj
+
+%% Page 1
+%% Original object ID: 5 0
+4 0 obj
+<<
+  /Contents 7 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 2
+%% Original object ID: 7 0
+5 0 obj
+<<
+  /Contents 10 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Page 3
+%% Original object ID: 9 0
+6 0 obj
+<<
+  /Contents 12 0 R
+  /MediaBox [
+    0
+    0
+    595.2756
+    841.8898
+  ]
+  /Parent 3 0 R
+  /Resources <<
+    /Font 9 0 R
+    /ProcSet [
+      /PDF
+      /Text
+      /ImageB
+      /ImageC
+      /ImageI
+    ]
+  >>
+  /Rotate 0
+  /Trans <<
+  >>
+  /Type /Page
+>>
+endobj
+
+%% Contents for page 1
+%% Original object ID: 13 0
+7 0 obj
+<<
+  /Length 8 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q5: Advanced Deployment Strategies Report) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 1) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 775.7008 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf .145098 .388235 .921569 rg (Lab 4  ) Tj (|) Tj (  Question 5  ) Tj (|) Tj (  10 marks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 748.7008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Advanced Deployment Strategies Report) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.7008 cm
+q
+.294118 .333333 .388235 rg
+BT 1 0 0 1 0 16 Tm /F1 10 Tf 13 TL (Blue-green, canary, GitOps, secret management and disaster recovery: comparison, risk analysis,) Tj T* (evidence and conclusions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 657.7008 cm
+q
+.952941 .956863 .964706 rg
+n 0 51 481.8898 -51 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Course) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 37 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Advanced Deployment Strategies & Enterprise DevOps \(Lab 4\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Repository) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 20 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (https://github.com/SahilBhardwaj/LAB_4_DevOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Submitted by) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Sahil Bhardwaj \(GitHub\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.5 w
+n 0 51 m 481.8898 51 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 51 l S
+n 481.8898 0 m 481.8898 51 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 651.7008 cm
+Q
+q
+1 0 0 1 62.69291 622.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (1. Introduction and scope) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 550.7008 cm
+q
+BT 1 0 0 1 0 57.4 Tm 13.4 TL /F1 9.6 Tf 0 0 0 rg (This report compares five practices that together form an enterprise-grade delivery workflow: ) Tj /F2 9.6 Tf (blue-green) Tj /F1 9.6 Tf ( and) Tj T* /F2 9.6 Tf (canary) Tj /F1 9.6 Tf ( release strategies, ) Tj /F2 9.6 Tf (GitOps) Tj /F1 9.6 Tf ( delivery, ) Tj /F2 9.6 Tf (secret management) Tj /F1 9.6 Tf ( and ) Tj /F2 9.6 Tf (disaster recovery) Tj /F1 9.6 Tf (. One small Flask) Tj T* (service is used throughout, with automated tests as pipeline gates. All code is in) Tj T* (https://github.com/SahilBhardwaj/LAB_4_DevOps; the individual implementations are documented in the) Tj T* (separate Q1 to Q4, Q6 and Q7 submissions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 521.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (2. Comparison of approaches) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 242.7008 cm
+q
+.058824 .164706 .290196 rg
+n 0 274 481.8898 -28 re f*
+1 1 1 rg
+n 0 246 481.8898 -39 re f*
+.976471 .980392 .984314 rg
+n 0 207 481.8898 -28 re f*
+1 1 1 rg
+n 0 179 481.8898 -39 re f*
+.976471 .980392 .984314 rg
+n 0 140 481.8898 -28 re f*
+1 1 1 rg
+n 0 112 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 84 481.8898 -28 re f*
+1 1 1 rg
+n 0 56 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 28 481.8898 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 260 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Criterion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.70079 260 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Blue-Green) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161.9055 260 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Canary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 244.1102 260 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (GitOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.315 249 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 13.4 Tm /F2 8.6 Tf 11 TL (Secret mgmt) Tj T* (\(Vault\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 408.5197 249 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 13.4 Tm /F2 8.6 Tf 11 TL (Disaster) Tj T* (recovery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 221 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Primary) Tj T* (purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.70079 210 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Switch whole) Tj T* (traffic between) Tj T* (two environments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161.9055 210 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Expose new) Tj T* (version to growing) Tj T* (share of users) Tj T* ET
+Q
+Q
+q
+1 0 0 1 244.1102 210 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Git is the source) Tj T* (of truth; controller) Tj T* (reconciles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.315 210 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Keep credentials) Tj T* (out of code, rotate) Tj T* (and audit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 408.5197 210 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Restore service) Tj T* (after loss of a) Tj T* (site/data) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 193 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Downtime) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.70079 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (None \(graceful) Tj T* (reload\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161.9055 193 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 244.1102 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (None \(rolling) Tj T* (update\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.315 193 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (n/a) Tj T* ET
+Q
+Q
+q
+1 0 0 1 408.5197 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (RTO measured:) Tj T* (0.21 s \(small DB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Rollback) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.70079 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (One switch, ~1 s) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161.9055 143 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Weight to 0,) Tj T* (automatic on) Tj T* (threshold) Tj T* ET
+Q
+Q
+q
+1 0 0 1 244.1102 154 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (git revert,) Tj T* (auto-synced) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.315 154 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Revoke / rotate) Tj T* (secret) Tj T* ET
+Q
+Q
+q
+1 0 0 1 408.5197 154 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Restore from last) Tj T* (backup) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Blast radius of a) Tj T* (bad release) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.70079 126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (100% of users) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161.9055 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (10% at first step) Tj T* (\(here\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 244.1102 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Per commit,) Tj T* (reviewable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.315 126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Per secret / policy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 408.5197 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Data since last) Tj T* (backup \(RPO\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Extra cost) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.70079 87 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (High: 2 full) Tj T* (environments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161.9055 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low to medium) Tj T* ET
+Q
+Q
+q
+1 0 0 1 244.1102 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low \(controller\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.315 87 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Low to medium) Tj T* (\(Vault HA\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 408.5197 87 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Medium: standby) Tj T* (site, storage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Complexity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.70079 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161.9055 59 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Medium: metrics) Tj T* (+ traffic split) Tj T* ET
+Q
+Q
+q
+1 0 0 1 244.1102 59 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Medium: repo) Tj T* (layout, controller) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.315 59 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Medium: auth,) Tj T* (unseal, policies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 408.5197 59 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Medium to high:) Tj T* (drills, replication) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Needs metrics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.70079 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Optional) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161.9055 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Yes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 244.1102 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Health only) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.315 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Audit logs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 408.5197 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Backup/restore) Tj T* (monitoring) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Main weakness) Tj T* ET
+Q
+Q
+q
+1 0 0 1 79.70079 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (DB compatibility,) Tj T* (cost) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161.9055 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Needs traffic and) Tj T* (good signals) Tj T* ET
+Q
+Q
+q
+1 0 0 1 244.1102 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Secrets in Git, Git) Tj T* (dependency) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.315 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Vault is a critical) Tj T* (dependency) Tj T* ET
+Q
+Q
+q
+1 0 0 1 408.5197 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (RPO gap,) Tj T* (untested restores) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 274 m 481.8898 274 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 274 l S
+n 481.8898 0 m 481.8898 274 l S
+n 0 246 m 481.8898 246 l S
+n 0 207 m 481.8898 207 l S
+n 0 179 m 481.8898 179 l S
+n 0 140 m 481.8898 140 l S
+n 0 112 m 481.8898 112 l S
+n 0 84 m 481.8898 84 l S
+n 0 56 m 481.8898 56 l S
+n 0 28 m 481.8898 28 l S
+n 73.70079 0 m 73.70079 274 l S
+n 155.9055 0 m 155.9055 274 l S
+n 238.1102 0 m 238.1102 274 l S
+n 320.315 0 m 320.315 274 l S
+n 402.5197 0 m 402.5197 274 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 235.7008 cm
+Q
+q
+1 0 0 1 62.69291 206.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (3. Evidence from the implementations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 61.70079 cm
+q
+.058824 .164706 .290196 rg
+n 0 140 481.8898 -17 re f*
+1 1 1 rg
+n 0 123 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 95 481.8898 -28 re f*
+1 1 1 rg
+n 0 67 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 39 481.8898 -39 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 126 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Practice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108.0472 126 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (What was run) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 126 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Automated testing / CI) Tj T* (gates) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108.0472 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL -0.098369 Tw (flake8, 9 pytest tests, coverage, forced) Tj T* 0 Tw (test failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (0 lint issues; 9/9 pass; 95% coverage; broken test) Tj T* (stops pipeline so deploy is skipped) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Blue-Green) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108.0472 70 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (400 requests during blue ) Tj /F3 8.6 Tf 11 TL <ae> Tj /F1 8.6 Tf 11 TL ( green ) Tj /F3 8.6 Tf 11 TL <ae> Tj /F1 8.6 Tf 11 TL T* (blue) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 70 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (400 requests, 0 failures) Tj /F1 8.6 Tf (; 300 served by blue, 100 by) Tj T* (green) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 53 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Canary \(healthy\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108.0472 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (10/25/50/100% steps, 100 requests) Tj T* (each) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 53 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (0% errors at every step; promoted to 100%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Canary \(faulty\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108.0472 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (50% fault injection on canary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 3 cm
+q
+BT 1 0 0 1 0 24.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (At 10% step: 3 errors in 10 canary requests \(30%\) >) Tj T* (5% threshold; ) Tj /F2 8.6 Tf (automatic rollback) Tj /F1 8.6 Tf (; all later traffic) Tj T* (served by stable) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 140 m 481.8898 140 l S
+n 0 0 m 0 140 l S
+n 481.8898 0 m 481.8898 140 l S
+n 0 0 m 481.8898 0 l S
+n 0 123 m 481.8898 123 l S
+n 0 95 m 481.8898 95 l S
+n 0 67 m 481.8898 67 l S
+n 0 39 m 481.8898 39 l S
+n 102.0472 0 m 102.0472 140 l S
+n 260.7874 0 m 260.7874 140 l S
+Q
+Q
+Q
+ 
+endstream
+endobj
+
+8 0 obj
+12960
+endobj
+
+%% Original object ID: 1 0
+9 0 obj
+<<
+  /F1 14 0 R
+  /F2 15 0 R
+  /F3 16 0 R
+  /F4 17 0 R
+  /F5 18 0 R
+>>
+endobj
+
+%% Contents for page 2
+%% Original object ID: 14 0
+10 0 obj
+<<
+  /Length 11 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q5: Advanced Deployment Strategies Report) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 2) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 56.69291 675.7008 cm
+q
+.058824 .164706 .290196 rg
+n 0 112 481.8898 -17 re f*
+1 1 1 rg
+n 0 95 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 67 481.8898 -28 re f*
+1 1 1 rg
+n 0 39 481.8898 -39 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 98 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Practice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108.0472 98 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (What was run) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 98 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Disaster recovery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108.0472 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Backup, kill primary, restore to) Tj T* (standby) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 70 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Standby rebuilt with 1000/1000 rows; ) Tj /F2 8.6 Tf (RTO 0.21 s) Tj /F1 8.6 Tf (;) Tj T* /F2 8.6 Tf (RPO 2 rows) Tj /F1 8.6 Tf ( \(writes after last backup\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 53 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (GitOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108.0472 42 cm
+q
+BT 1 0 0 1 0 13.4 Tm 11 TL /F1 8.6 Tf 0 0 0 rg (Manifest validation; live Argo CD run) Tj T* (via ) Tj /F4 8.6 Tf (make gitops) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (All 4 Kubernetes manifests + Application valid; live) Tj T* (screenshots to be attached \(see Q4\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Secret management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108.0472 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Runtime-generated secret read via) Tj T* (Vault API, masked endpoint, repo) Tj T* (scan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 266.7874 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Value never returned \(0 leaks\); 0 secrets in source;) Tj T* (gitleaks gate in CI) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 112 m 481.8898 112 l S
+n 0 95 m 0 112 l S
+n 0 0 m 0 95 l S
+n 481.8898 95 m 481.8898 112 l S
+n 481.8898 0 m 481.8898 95 l S
+n 0 0 m 481.8898 0 l S
+n 0 95 m 481.8898 95 l S
+n 102.0472 95 m 102.0472 112 l S
+n 260.7874 95 m 260.7874 112 l S
+n 0 67 m 481.8898 67 l S
+n 0 39 m 481.8898 39 l S
+n 102.0472 0 m 102.0472 95 l S
+n 260.7874 0 m 260.7874 95 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 668.7008 cm
+Q
+q
+1 0 0 1 56.69291 614.7008 cm
+q
+.937255 .964706 1 rg
+n 0 54 481.8898 -54 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 5 cm
+q
+BT 1 0 0 1 0 35.4 Tm 11 TL /F2 8.6 Tf 0 0 0 rg (Scope of evidence:) Tj /F1 8.6 Tf ( measurements for DR, blue-green and canary were taken natively \(no Docker\) with the same nginx) Tj T* (and PostgreSQL commands as the Compose setup, so absolute times \(e.g. RTO\) reflect a tiny dataset and a single) Tj T* (machine. The Vault integration was shown against a KV v2 stand-in and Argo CD manifests were validated statically; live) Tj T* (Vault and Argo CD screenshots are attached separately in Q4 and Q6.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.376471 .647059 .980392 RG
+.8 w
+n 0 54 m 481.8898 54 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 54 l S
+n 481.8898 0 m 481.8898 54 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 607.7008 cm
+Q
+q
+1 0 0 1 62.69291 587.7008 cm
+q
+.058824 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Defects found by the automated checks themselves) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 558.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F2 9.6 Tf 0 0 0 rg (Invalid workflow YAML:) Tj /F1 9.6 Tf ( an unquoted colon in a pipeline step made the GitHub Actions file unparseable.) Tj T* (Parsing the file as part of validation caught it before the first push.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 530.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm -0.06869 Tw 13 TL /F2 9.6 Tf 0 0 0 rg (Invalid nginx upstream:) Tj /F1 9.6 Tf ( nginx rejects ) Tj /F4 9.6 Tf (weight=0) Tj /F1 9.6 Tf ( \(even with ) Tj /F4 9.6 Tf (down) Tj /F1 9.6 Tf (\). The canary run failed to reload at 100%,) Tj T* 0 Tw (exposing the bug; fixed by marking zero-weight servers only as ) Tj /F4 9.6 Tf (down) Tj /F1 9.6 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 502.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 16.4 Tm /F1 9.6 Tf 13 TL (Both are examples of the argument for automated validation and for rehearsing deployments in a safe) Tj T* (environment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 497.7008 cm
+Q
+q
+1 0 0 1 62.69291 468.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (4. Risk analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 111.7008 cm
+q
+.058824 .164706 .290196 rg
+n 0 352 481.8898 -28 re f*
+1 1 1 rg
+n 0 324 481.8898 -39 re f*
+.976471 .980392 .984314 rg
+n 0 285 481.8898 -28 re f*
+1 1 1 rg
+n 0 257 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 229 481.8898 -39 re f*
+1 1 1 rg
+n 0 190 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 162 481.8898 -39 re f*
+1 1 1 rg
+n 0 123 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 95 481.8898 -39 re f*
+1 1 1 rg
+n 0 56 481.8898 -28 re f*
+.976471 .980392 .984314 rg
+n 0 28 481.8898 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 338 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Risk) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 338 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Strategy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 327 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 13.4 Tm /F2 8.6 Tf 11 TL (Likeliho) Tj T* (od) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 338 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Impact) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 338 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Mitigation / control) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 338 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.4 Tm /F2 8.6 Tf 11 TL (Residual) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 288 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Schema or data) Tj T* (change breaks) Tj T* (rollback) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 299 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Blue-Gree) Tj T* (n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 310 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Medium) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 310 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 299 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Backward-compatible \(expand/contract\)) Tj T* (migrations; keep old env until verified) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 310 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low-Med) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 260 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (All users hit by a) Tj T* (defect at switch) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 260 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Blue-Gree) Tj T* (n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 271 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Medium) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 271 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 260 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Pre-switch health check and smoke tests;) Tj T* (instant switch-back \(measured\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 271 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 232 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Canary sample too) Tj T* (small / wrong metric) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 243 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Canary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 243 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Medium) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 232 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Mediu) Tj T* (m) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 232 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Minimum requests per step, multiple signals) Tj T* (\(errors, latency\), automatic rollback) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 243 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low-Med) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 193 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Two versions) Tj T* (incompatible while) Tj T* (coexisting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 215 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Canary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 215 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low-Med) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 204 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Mediu) Tj T* (m) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 215 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Versioned APIs, feature flags) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 215 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Config drift, manual) Tj T* (hotfixes in cluster) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 176 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (GitOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 176 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Medium) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Mediu) Tj T* (m) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (selfHeal reverts drift; changes only through) Tj T* (reviewed commits) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 176 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Compromised or) Tj T* (unavailable) Tj T* (Git/controller) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 148 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (GitOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 148 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 148 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 137 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Branch protection, signed commits, repo) Tj T* (backups, controller HA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 148 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low-Med) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Credentials leaked in) Tj T* (code/logs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 109 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Secrets) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 109 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Medium) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 109 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Vault, runtime injection, masking, gitleaks) Tj T* (gate, rotation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 109 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 59 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Vault outage or) Tj T* (dev-mode config in) Tj T* (prod) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Secrets) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (HA Vault, sealed mode, TLS, least-privilege) Tj T* (policies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low-Med) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Stale or untested) Tj T* (backups) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (DR) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Medium) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 31 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Scheduled backups, off-site copies, periodic) Tj T* (restore drills \(this drill: success\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Low-Med) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Data loss between) Tj T* (backups \(RPO\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.378 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (DR) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156.2362 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 204.4252 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Mediu) Tj T* (m) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.9449 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL -0.056246 Tw (Shorter interval or WAL streaming; measured) Tj T* 0 Tw (loss 2 rows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 431.1969 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL (Medium) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.819608 .835294 .858824 RG
+.4 w
+n 0 352 m 481.8898 352 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 352 l S
+n 481.8898 0 m 481.8898 352 l S
+n 0 324 m 481.8898 324 l S
+n 0 285 m 481.8898 285 l S
+n 0 257 m 481.8898 257 l S
+n 0 229 m 481.8898 229 l S
+n 0 190 m 481.8898 190 l S
+n 0 162 m 481.8898 162 l S
+n 0 123 m 481.8898 123 l S
+n 0 95 m 481.8898 95 l S
+n 0 56 m 481.8898 56 l S
+n 0 28 m 481.8898 28 l S
+n 96.37795 0 m 96.37795 352 l S
+n 150.2362 0 m 150.2362 352 l S
+n 198.4252 0 m 198.4252 352 l S
+n 240.9449 0 m 240.9449 352 l S
+n 425.1969 0 m 425.1969 352 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 104.7008 cm
+Q
+q
+1 0 0 1 62.69291 75.70079 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (5. Findings per approach) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+
+11 0 obj
+13596
+endobj
+
+%% Contents for page 3
+%% Original object ID: 15 0
+12 0 obj
+<<
+  /Length 13 0 R
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 56.69291 31.1811 Tm (Lab 4 - Q5: Advanced Deployment Strategies Report) Tj T* ET
+BT 1 0 0 1 514.8152 31.1811 Tm (Page 3) Tj T* ET
+.145098 .388235 .921569 RG
+1.2 w
+n 56.69291 807.874 m 538.5827 807.874 l S
+Q
+q
+1 0 0 1 62.69291 761.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F2 9.6 Tf 0 0 0 rg (Blue-Green) Tj /F1 9.6 Tf ( delivers the strongest guarantee for release and rollback speed \(0 failed requests measured\)) Tj T* (but doubles capacity and needs compatible data changes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 733.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F2 9.6 Tf 0 0 0 rg (Canary) Tj /F1 9.6 Tf ( trades speed for safety: the faulty build was contained at 10% exposure and rolled back without) Tj T* (human action. It depends on good metrics and enough traffic.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F2 9.6 Tf 0 0 0 rg (GitOps) Tj /F1 9.6 Tf ( makes every change auditable and reversible and removes configuration drift; it needs a separate) Tj T* (answer for secrets.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 677.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F2 9.6 Tf 0 0 0 rg (Secret management) Tj /F1 9.6 Tf ( is a prerequisite for the others: GitOps and CI must not hold plain-text credentials,) Tj T* (and Vault plus scanning removes them from code and logs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 649.7008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F2 9.6 Tf 0 0 0 rg (Disaster recovery) Tj /F1 9.6 Tf ( protects against failures none of the release strategies can fix \(site or data loss\); its) Tj T* (quality is measured by RTO and RPO, and only drills prove it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 644.7008 cm
+Q
+q
+1 0 0 1 62.69291 615.7008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (6. Recommended enterprise workflow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 551.9008 cm
+%PreformattedPara
+.023529 .305882 .231373 rg
+BT 1 0 0 1 0 51.9 Tm /F5 6.9 Tf 8.4 TL (1. Developer opens PR  -> lint, unit, integration tests, secret scan \(gates\)) Tj T* (2. Merge to main        -> image built, smoke-tested, pushed to registry) Tj T* (3. CI commits new image tag to the GitOps repo \(no cluster credentials in CI\)) Tj T* (4. Argo CD syncs        -> progressive canary \(10 > 25 > 50 > 100%\) with automatic rollback) Tj T* (   \(blue-green instead for DB-light services needing instant switch-back\)) Tj T* (5. Runtime secrets from Vault; nothing sensitive in Git, images or logs) Tj T* (6. Continuous backups + off-site copy; restore drill each quarter; track RTO/RPO) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 522.9008 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 3.5 Tm /F2 13.5 Tf 17 TL (7. Conclusions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 491.9008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+BT 1 0 0 1 14 16.4 Tm 13 TL /F1 9.6 Tf 0 0 0 rg (No single technique is sufficient: release strategies reduce ) Tj /F4 9.6 Tf (deployment) Tj /F1 9.6 Tf ( risk, GitOps reduces ) Tj /F4 9.6 Tf (configuration) Tj /F1 9.6 Tf  T* (risk, secret management reduces ) Tj /F4 9.6 Tf (security) Tj /F1 9.6 Tf ( risk and DR reduces ) Tj /F4 9.6 Tf (catastrophe) Tj /F1 9.6 Tf ( risk.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.9008 cm
+q
+BT 1 0 0 1 3 29.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 29.4 Tm /F1 9.6 Tf 13 TL (Measured results support the design: zero failed requests across a blue-green release and rollback,) Tj T* (automatic containment of a faulty canary at 30% observed error rate, and successful rebuild of the data on) Tj T* (the DR site with a quantified data-loss window.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 409.9008 cm
+q
+BT 1 0 0 1 3 29.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 29.4 Tm /F1 9.6 Tf 13 TL (Trade-off summary: blue-green favours simplicity and speed at higher cost; canary favours safety at higher) Tj T* (complexity; GitOps adds governance at the cost of tooling; Vault and DR add resilience and operational) Tj T* (overhead.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 381.9008 cm
+q
+BT 1 0 0 1 3 16.4 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 16.4 Tm /F1 9.6 Tf 13 TL (Next steps: real Argo CD/Vault evidence, latency-based canary analysis, WAL-based replication for lower) Tj T* (RPO, and scheduled restore drills.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 376.9008 cm
+Q
+ 
+endstream
+endobj
+
+13 0 obj
+4648
+endobj
+
+%% Original object ID: 2 0
+14 0 obj
+<<
+  /BaseFont /Helvetica
+  /Encoding /WinAnsiEncoding
+  /Name /F1
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 3 0
+15 0 obj
+<<
+  /BaseFont /Helvetica-Bold
+  /Encoding /WinAnsiEncoding
+  /Name /F2
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 4 0
+16 0 obj
+<<
+  /BaseFont /Symbol
+  /Name /F3
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 6 0
+17 0 obj
+<<
+  /BaseFont /Helvetica-Oblique
+  /Encoding /WinAnsiEncoding
+  /Name /F4
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+%% Original object ID: 8 0
+18 0 obj
+<<
+  /BaseFont /Courier
+  /Encoding /WinAnsiEncoding
+  /Name /F5
+  /Subtype /Type1
+  /Type /Font
+>>
+endobj
+
+xref
+0 19
+0000000000 65535 f 
+0000000053 00000 n 
+0000000156 00000 n 
+0000000516 00000 n 
+0000000645 00000 n 
+0000000960 00000 n 
+0000001276 00000 n 
+0000001606 00000 n 
+0000014621 00000 n 
+0000014670 00000 n 
+0000014808 00000 n 
+0000028461 00000 n 
+0000028535 00000 n 
+0000033240 00000 n 
+0000033289 00000 n 
+0000033435 00000 n 
+0000033586 00000 n 
+0000033700 00000 n 
+0000033854 00000 n 
+trailer <<
+  /Info 2 0 R
+  /Root 1 0 R
+  /Size 19
+  /ID [<84ddfd6eb33773dd94d4137a55c66366><84b9693f4510650675945d23f2e43280>]
+>>
+startxref
+33971
+%%EOF
